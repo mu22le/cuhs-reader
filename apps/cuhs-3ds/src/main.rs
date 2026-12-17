@@ -88,6 +88,8 @@ fn main() {
         cursor: 0,
     };
 
+    let mut dirty = true;
+
     while apt.main_loop() {
         hid.scan_input();
         let down = hid.keys_down();
@@ -95,31 +97,100 @@ fn main() {
             break;
         }
 
+        if dirty {
+            match &mut state {
+                DsScreen::Chooser { entries, cursor } => {
+                    bottom_console.select();
+                    println!("\x1b[2J\x1b[0;0HCUHS 3DS — Guides ({})\n", GUIDES_DIR);
+                    if entries.is_empty() {
+                        println!("No .cuhs or .uhs guides found.");
+                    } else {
+                        for (i, e) in entries.iter().enumerate() {
+                            let mark = if i == *cursor { ">" } else { " " };
+                            let tag = if e.is_uhs { "[UHS]" } else { "[CUHS]" };
+                            println!("{} {} {}", mark, tag, e.name);
+                        }
+                    }
+                    top_console.select();
+                    println!("\x1b[2J\x1b[0;0H[A] Open  [X] Refresh  [Start] Exit");
+                }
+                #[cfg(feature = "on-device-convert")]
+                DsScreen::ConfirmConvert { entry } => {
+                    top_console.select();
+                    println!(
+                        "\x1b[2J\x1b[0;0HConvert '{}' to .cuhs?\n\n[A] Confirm Convert\n[B] Cancel",
+                        entry.name
+                    );
+                }
+                #[cfg(feature = "on-device-convert")]
+                DsScreen::Converting { entry, .. } => {
+                    top_console.select();
+                    println!("\x1b[2J\x1b[0;0HConverting '{}'...", entry.name);
+                }
+                DsScreen::Reader {
+                    doc,
+                    session,
+                    in_toc,
+                    in_hint,
+                } => {
+                    bottom_console.select();
+                    if *in_toc {
+                        println!("\x1b[2J\x1b[0;0H{} — Table of Contents\n", doc.title);
+                        for (i, item) in doc.toc.iter().enumerate() {
+                            let mark = if i == session.cursor { ">" } else { " " };
+                            let indent = if item.depth == 2 { "  +- " } else { "" };
+                            println!("{} {}{}", mark, indent, item.title);
+                        }
+                    } else {
+                        let children = doc.read_children(session.current_node).unwrap_or_default();
+                        println!("\x1b[2J\x1b[0;0HTree ({} items)\n", children.len());
+                        for (i, ch) in children.iter().enumerate() {
+                            let mark = if i == session.cursor { ">" } else { " " };
+                            println!("{} {}", mark, ch.label);
+                        }
+                    }
+
+                    top_console.select();
+                    if *in_hint {
+                        if let Ok(node) = doc.read_node(session.current_node) {
+                            let lines = doc.read_lines(&node).unwrap_or_default();
+                            println!("\x1b[2J\x1b[0;0H{}\n", node.label);
+                            for (i, line) in lines.iter().take(session.revealed_hints).enumerate() {
+                                println!("Hint {}/{}: {}\n", i + 1, lines.len(), line);
+                            }
+                            if session.revealed_hints < lines.len() {
+                                println!("[A] Next Hint  [B] Back");
+                            } else {
+                                println!("All hints shown.  [B] Back");
+                            }
+                        }
+                    } else {
+                        println!("\x1b[2J\x1b[0;0H[A] Open/Reveal  [B] Back  [Select] Index");
+                    }
+                }
+            }
+            dirty = false;
+        }
+
         match &mut state {
             DsScreen::Chooser { entries, cursor } => {
-                bottom_console.select();
-                println!("\x1b[2JCUHS 3DS — Guides ({})\n", GUIDES_DIR);
-                for (i, e) in entries.iter().enumerate() {
-                    let mark = if i == *cursor { ">" } else { " " };
-                    let tag = if e.is_uhs { "[UHS]" } else { "[CUHS]" };
-                    println!("{} {} {}", mark, tag, e.name);
-                }
-                top_console.select();
-                println!("\x1b[2J[A] Open  [X] Refresh  [Start] Exit");
-
                 if down.contains(KeyPad::DPAD_UP) && *cursor > 0 {
                     *cursor -= 1;
+                    dirty = true;
                 } else if down.contains(KeyPad::DPAD_DOWN) && *cursor + 1 < entries.len() {
                     *cursor += 1;
+                    dirty = true;
                 } else if down.contains(KeyPad::X) {
                     *entries = scan_sd_guides();
                     *cursor = 0;
+                    dirty = true;
                 } else if down.contains(KeyPad::A) {
                     if let Some(sel) = entries.get(*cursor).cloned() {
                         if sel.is_uhs {
                             #[cfg(feature = "on-device-convert")]
                             {
                                 state = DsScreen::ConfirmConvert { entry: sel };
+                                dirty = true;
                             }
                         } else if let Ok(f) = File::open(&sel.path) {
                             if let Ok(doc) = CuhsDocument::open(DsFileSource(f)) {
@@ -129,6 +200,7 @@ fn main() {
                                     in_toc: true,
                                     in_hint: false,
                                 };
+                                dirty = true;
                             }
                         }
                     }
@@ -137,23 +209,20 @@ fn main() {
 
             #[cfg(feature = "on-device-convert")]
             DsScreen::ConfirmConvert { entry } => {
-                top_console.select();
-                println!(
-                    "\x1b[2JConvert '{}' to .cuhs?\n\n[A] Confirm Convert\n[B] Cancel",
-                    entry.name
-                );
                 if down.contains(KeyPad::A) {
                     if let Ok(raw) = fs::read(&entry.path) {
                         state = DsScreen::Converting {
                             entry: entry.clone(),
                             job: ConversionJob::new(&raw),
                         };
+                        dirty = true;
                     }
                 } else if down.contains(KeyPad::B) {
                     state = DsScreen::Chooser {
                         entries: scan_sd_guides(),
                         cursor: 0,
                     };
+                    dirty = true;
                 }
             }
 
@@ -161,13 +230,14 @@ fn main() {
             DsScreen::Converting { entry, job } => {
                 let progress = job.step(128);
                 top_console.select();
-                println!("\x1b[2JConverting '{}'...\nProgress: {}%", entry.name, progress.percent);
+                println!("\x1b[2J\x1b[0;0HConverting '{}'...\nProgress: {}%", entry.name, progress.percent);
 
                 if down.contains(KeyPad::B) {
                     state = DsScreen::Chooser {
                         entries: scan_sd_guides(),
                         cursor: 0,
                     };
+                    dirty = true;
                 } else if progress.phase == ConversionPhase::Done {
                     let out_path = entry.path.with_extension("cuhs");
                     let done = std::mem::replace(job, ConversionJob::new(&[]));
@@ -182,6 +252,7 @@ fn main() {
                             };
                         }
                     }
+                    dirty = true;
                 }
             }
 
@@ -191,57 +262,35 @@ fn main() {
                 in_toc,
                 in_hint,
             } => {
-                // Bottom screen: 2-Layer TOC / Tree navigation
-                bottom_console.select();
-                if *in_toc {
-                    println!("\x1b[2J{} — Table of Contents\n", doc.title);
-                    for (i, item) in doc.toc.iter().enumerate() {
-                        let mark = if i == session.cursor { ">" } else { " " };
-                        let indent = if item.depth == 2 { "  └─ " } else { "" };
-                        println!("{} {}{}", mark, indent, item.title);
-                    }
-                } else {
-                    let children = doc.read_children(session.current_node).unwrap_or_default();
-                    println!("\x1b[2JTree ({} items)\n", children.len());
-                    for (i, ch) in children.iter().enumerate() {
-                        let mark = if i == session.cursor { ">" } else { " " };
-                        println!("{} {}", mark, ch.label);
-                    }
-                }
-
-                // Top screen: Progressive hint display
-                top_console.select();
-                if *in_hint {
-                    if let Ok(node) = doc.read_node(session.current_node) {
-                        let lines = doc.read_lines(&node).unwrap_or_default();
-                        println!("\x1b[2J{}\n", node.label);
-                        for (i, line) in lines.iter().take(session.revealed_hints).enumerate() {
-                            println!("Hint {}/{}: {}\n", i + 1, lines.len(), line);
-                        }
-                    }
-                } else {
-                    println!("\x1b[2J[A] Open/Reveal  [B] Back  [Select] Index");
-                }
-
                 if *in_toc {
                     if down.contains(KeyPad::DPAD_UP) && session.cursor > 0 {
                         session.cursor -= 1;
+                        dirty = true;
                     } else if down.contains(KeyPad::DPAD_DOWN)
                         && session.cursor + 1 < doc.toc.len()
                     {
                         session.cursor += 1;
+                        dirty = true;
                     } else if down.contains(KeyPad::A) {
                         if let Some(entry) = doc.toc.get(session.cursor) {
-                            session.jump_to_node(entry.node_index);
+                            let target = entry.node_index;
+                            session.jump_to_node(target);
+                            *in_hint = doc
+                                .read_node(target)
+                                .map(|n| matches!(n.node_type, NodeType::Hint | NodeType::Text))
+                                .unwrap_or(false);
                         } else {
                             *session = ReaderSession::default();
+                            *in_hint = false;
                         }
                         *in_toc = false;
+                        dirty = true;
                     } else if down.contains(KeyPad::B) {
                         state = DsScreen::Chooser {
                             entries: scan_sd_guides(),
                             cursor: 0,
                         };
+                        dirty = true;
                     }
                 } else if *in_hint {
                     if down.contains(KeyPad::A) {
@@ -249,30 +298,39 @@ fn main() {
                             let total = doc.read_lines(&node).map(|l| l.len()).unwrap_or(0);
                             if session.revealed_hints < total {
                                 session.revealed_hints += 1;
+                                dirty = true;
                             }
                         }
                     } else if down.contains(KeyPad::B) {
                         session.go_back();
                         *in_hint = false;
+                        dirty = true;
                     }
                 } else {
                     let children = doc.read_children(session.current_node).unwrap_or_default();
                     if down.contains(KeyPad::DPAD_UP) && session.cursor > 0 {
                         session.cursor -= 1;
+                        dirty = true;
                     } else if down.contains(KeyPad::DPAD_DOWN)
                         && session.cursor + 1 < children.len()
                     {
                         session.cursor += 1;
+                        dirty = true;
                     } else if down.contains(KeyPad::SELECT) {
                         session.cursor = 0;
                         *in_toc = true;
+                        dirty = true;
                     } else if down.contains(KeyPad::A) {
                         if let Some(child) = children.get(session.cursor) {
                             session.enter_node(child.node_index);
                             *in_hint = matches!(child.node_type, NodeType::Hint | NodeType::Text);
+                            dirty = true;
                         }
-                    } else if down.contains(KeyPad::B) && !session.go_back() {
-                        *in_toc = true;
+                    } else if down.contains(KeyPad::B) {
+                        if !session.go_back() {
+                            *in_toc = true;
+                        }
+                        dirty = true;
                     }
                 }
             }
