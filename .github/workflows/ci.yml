@@ -76,9 +76,10 @@ jobs:
       - name: Install cargo-psp
         run: cargo install cargo-psp --locked
 
-      - name: Fetch rust-psp source (without libunwind/rustc submodule)
+      - name: Fetch and patch rust-psp source
         run: |
           curl -sL https://github.com/overdrivenpotato/rust-psp/archive/da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b.tar.gz | tar -xz -C /tmp
+          python3 scripts/patch-rust-psp.py /tmp/rust-psp-da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b/psp/src/alloc_impl.rs
           printf '\n[patch.crates-io]\npsp = { path = "/tmp/rust-psp-da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b/psp" }\n' >> apps/cuhs-psp/Cargo.toml
 
       - name: Build PSP EBOOT.PBP (Steps 5 & 6)
