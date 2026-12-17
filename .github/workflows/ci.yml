@@ -76,12 +76,14 @@ jobs:
       - name: Install cargo-psp
         run: cargo install cargo-psp --locked
 
+      - name: Fetch rust-psp source (without libunwind/rustc submodule)
+        run: |
+          curl -sL https://github.com/overdrivenpotato/rust-psp/archive/da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b.tar.gz | tar -xz -C /tmp
+          printf '\n[patch.crates-io]\npsp = { path = "/tmp/rust-psp-da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b/psp" }\n' >> apps/cuhs-psp/Cargo.toml
+
       - name: Build PSP EBOOT.PBP (Steps 5 & 6)
         working-directory: apps/cuhs-psp
-        run: |
-          cargo fetch
-          cargo build -Z build-std=core,compiler_builtins,alloc,panic_unwind,panic_abort --target mipsel-sony-psp --release
-          cargo psp --release
+        run: cargo psp --release
 
       - name: Upload EBOOT.PBP artifact
         uses: actions/upload-artifact@v4
