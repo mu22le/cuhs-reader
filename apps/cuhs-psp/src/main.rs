@@ -14,7 +14,7 @@ use cuhs_reader::{CuhsDocument, CuhsReadSource, ReaderSession};
 use psp::sys::{
     sceCtrlPeekBufferPositive, sceDisplayWaitVblankStart, sceIoClose, sceIoDclose, sceIoDopen,
     sceIoDread, sceIoLseek, sceIoOpen, sceIoRead, sceIoWrite, sceUtilityGetSystemParamInt,
-    CtrlButtons, IoOpenFlags, IoWhence, SceCtrlData, SceIoDirent,
+    CtrlButtons, IoOpenFlags, IoWhence, SceCtrlData, SceIoDirent, SystemParamId,
 };
 
 #[cfg(feature = "on-device-convert")]
@@ -23,7 +23,6 @@ use cuhs_converter::{ConversionJob, ConversionPhase};
 psp::module!("cuhs_psp", 1, 0);
 
 const GUIDES_DIR: &[u8] = b"ms0:/PSP/GAME/UHSReader/guides\0";
-const PSP_PARAM_BUTTON_ASSIGN: i32 = 9;
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 struct ButtonScheme {
@@ -36,7 +35,8 @@ struct ButtonScheme {
 fn query_system_button_scheme() -> ButtonScheme {
     let mut val: i32 = 1; // Default US/EU: Cross confirms
     unsafe {
-        let _ = sceUtilityGetSystemParamInt(PSP_PARAM_BUTTON_ASSIGN, &mut val);
+        // SystemParamId::Unknown corresponds to parameter ID 9 (BUTTON_ASSIGN)
+        let _ = sceUtilityGetSystemParamInt(SystemParamId::Unknown, &mut val);
     }
     if val == 0 {
         // JP / Asia: Circle confirms, Cross cancels
@@ -102,23 +102,26 @@ struct FileChoice {
     is_uhs: bool,
 }
 
+fn ends_with_ignore_ascii_case(s: &str, suffix: &str) -> bool {
+    s.len() >= suffix.len() && s[s.len() - suffix.len()..].eq_ignore_ascii_case(suffix)
+}
+
 fn scan_guides_dir() -> Vec<FileChoice> {
     let mut items = Vec::new();
     let dir = unsafe { sceIoDopen(GUIDES_DIR.as_ptr()) };
     if dir.0 < 0 {
         return items;
     }
-    let mut entry = SceIoDirent::default();
+    let mut entry: SceIoDirent = unsafe { core::mem::zeroed() };
     while unsafe { sceIoDread(dir, &mut entry) } > 0 {
         let len = entry.d_name.iter().position(|&b| b == 0).unwrap_or(entry.d_name.len());
         if let Ok(name) = core::str::from_utf8(&entry.d_name[..len]) {
-            let lower = name.to_ascii_lowercase();
-            if lower.ends_with(".cuhs") {
+            if ends_with_ignore_ascii_case(name, ".cuhs") {
                 items.push(FileChoice {
                     name: name.to_string(),
                     is_uhs: false,
                 });
-            } else if lower.ends_with(".uhs") {
+            } else if ends_with_ignore_ascii_case(name, ".uhs") {
                 items.push(FileChoice {
                     name: name.to_string(),
                     is_uhs: true,
@@ -154,7 +157,6 @@ enum PspScreen {
     },
 }
 
-#[no_mangle]
 fn psp_main() {
     psp::enable_home_button();
     psp::dprintln!("CUHS Reader for PSP initialized");
@@ -254,7 +256,12 @@ fn psp_main() {
                         cursor: 0,
                     };
                 } else if progress.phase == ConversionPhase::Done {
-                    let out_name = filename.replace(".uhs", ".cuhs");
+                    let stem = if ends_with_ignore_ascii_case(filename, ".uhs") {
+                        &filename[..filename.len() - 4]
+                    } else {
+                        filename.as_str()
+                    };
+                    let out_name = format!("{}.cuhs", stem);
                     let out_path = format!("ms0:/PSP/GAME/UHSReader/guides/{}\0", out_name);
                     let mut job_done = core::mem::replace(job, ConversionJob::new(&[]));
                     let bytes = job_done.take_output();
@@ -371,7 +378,7 @@ fn write_entire_psp_file(path_nul: &[u8], data: &[u8]) {
     let fd = unsafe { sceIoOpen(path_nul.as_ptr(), flags, 0o777) };
     if fd.0 >= 0 {
         unsafe {
-            let _ = sceIoWrite(fd, data.as_ptr() as *const c_void, data.len() as u32);
+            let _ = sceIoWrite(fd, data.as_ptr() as *const c_void, data.len());
             let _ = sceIoClose(fd);
         }
     }

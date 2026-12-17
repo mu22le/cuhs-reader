@@ -61,8 +61,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Setup Nightly Rust
-        uses: dtolnay/rust-toolchain@nightly
+        uses: dtolnay/rust-toolchain@stable
         with:
+          toolchain: nightly-2026-12-11
           components: rust-src
 
       - name: Cache Cargo dependencies
@@ -73,7 +74,7 @@ jobs:
             apps/cuhs-psp
 
       - name: Install cargo-psp
-        run: cargo install cargo-psp --locked
+        run: cargo install --locked --git https://github.com/overdrivenpotato/rust-psp --rev da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b cargo-psp
 
       - name: Build PSP EBOOT.PBP (Steps 5 & 6)
         working-directory: apps/cuhs-psp
@@ -99,12 +100,14 @@ jobs:
       - name: Install system build prerequisites
         run: |
           apt-get update -y
-          apt-get install -y curl build-essential git ca-certificates
+          apt-get install -y curl build-essential git ca-certificates clang libclang-dev
 
       - name: Install Nightly Rust + rust-src for 3DS
         run: |
           curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain nightly
           echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          echo "/opt/devkitpro/devkitARM/bin" >> "$GITHUB_PATH"
+          echo "/opt/devkitpro/tools/bin" >> "$GITHUB_PATH"
           "$HOME/.cargo/bin/rustup" component add rust-src --toolchain nightly
 
       - name: Install cargo-3ds
@@ -116,8 +119,9 @@ jobs:
           DEVKITPRO: /opt/devkitpro
           DEVKITARM: /opt/devkitpro/devkitARM
         run: |
-          export PATH="/opt/devkitpro/tools/bin:$PATH"
+          export PATH="/opt/devkitpro/devkitARM/bin:/opt/devkitpro/tools/bin:$PATH"
           cargo 3ds build --release
+          ls -la target/armv6k-nintendo-3ds/release/
           smdhtool --create "CUHS Hints" "Compact Universal Hint System Reader" "CUHS" icon.png target/armv6k-nintendo-3ds/release/cuhs-3ds.smdh
           3dsxtool target/armv6k-nintendo-3ds/release/cuhs-3ds.elf target/armv6k-nintendo-3ds/release/cuhs-3ds.3dsx --smdh=target/armv6k-nintendo-3ds/release/cuhs-3ds.smdh
 

@@ -13,3 +13,9 @@ ctru-rs = { git = "https://github.com/rust3ds/ctru-rs.git" }
 cuhs-format = { path = "../../crates/cuhs-format" }
 cuhs-reader = { path = "../../crates/cuhs-reader" }
 cuhs-converter = { path = "../../crates/cuhs-converter", optional = true }
+
+[package.metadata.cargo-3ds]
+name = "CUHS Hints"
+description = "Compact Universal Hint System Reader"
+authors = ["CUHS"]
+icon_path = "icon.png"

@@ -9,7 +9,7 @@ default = ["on-device-convert"]
 on-device-convert = ["dep:cuhs-converter"]
 
 [dependencies]
-psp = "0.3"
+psp = { git = "https://github.com/overdrivenpotato/rust-psp", rev = "da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b" }
 cuhs-format = { path = "../../crates/cuhs-format" }
 cuhs-reader = { path = "../../crates/cuhs-reader" }
 cuhs-converter = { path = "../../crates/cuhs-converter", optional = true }
