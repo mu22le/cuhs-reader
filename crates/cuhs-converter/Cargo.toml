@@ -1,0 +1,8 @@
+[package]
+name = "cuhs-converter"
+version = "0.1.0"
+edition = "2021"
+description = "Step 1: #![no_std] + alloc library to convert .uhs files into .cuhs"
+
+[dependencies]
+cuhs-format = { path = "../cuhs-format" }

@@ -1,0 +1,152 @@
+name: Build CUHS Tools & Handheld Viewers
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  cli-tools:
+    name: Build CLIs (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            label: linux-x86_64
+            ext: ""
+          - os: macos-latest
+            label: macos
+            ext: ""
+          - os: windows-latest
+            label: windows-x86_64
+            ext: ".exe"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run unit tests
+        run: cargo test --workspace
+
+      - name: Build CLI binaries (cuhs-convert & cuhs-view)
+        run: cargo build --release --bin cuhs-convert --bin cuhs-view
+
+      - name: Stage named CLI artifacts
+        shell: bash
+        run: |
+          mkdir -p dist-cli
+          cp "target/release/cuhs-convert${{ matrix.ext }}" "dist-cli/cuhs-convert-${{ matrix.label }}${{ matrix.ext }}"
+          cp "target/release/cuhs-view${{ matrix.ext }}" "dist-cli/cuhs-view-${{ matrix.label }}${{ matrix.ext }}"
+
+      - name: Upload CLI artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cuhs-cli-${{ matrix.label }}
+          path: dist-cli/*
+
+  psp-viewer:
+    name: Build PSP EBOOT.PBP (cargo-psp)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Nightly Rust (matches rust-toolchain.toml)
+        uses: dtolnay/rust-toolchain@v1
+        with:
+          toolchain: nightly-2024-09-01
+          components: rust-src
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            .
+            apps/cuhs-psp
+
+      - name: Install cargo-psp
+        run: cargo install cargo-psp --locked
+
+      - name: Build PSP EBOOT.PBP (Steps 5 & 6)
+        working-directory: apps/cuhs-psp
+        run: cargo psp --release
+
+      - name: Upload EBOOT.PBP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cuhs-psp-eboot
+          path: apps/cuhs-psp/target/mipsel-sony-psp/release/EBOOT.PBP
+
+  nintendo-3ds-viewer:
+    name: Build 3DS .3dsx (cargo-3ds)
+    runs-on: ubuntu-latest
+    container:
+      image: devkitpro/devkitarm:latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install system build prerequisites
+        run: |
+          apt-get update -y
+          apt-get install -y curl build-essential git ca-certificates
+
+      - name: Install Nightly Rust + armv6k-nintendo-3ds target
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain nightly
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.cargo/bin/rustup" target add armv6k-nintendo-3ds
+          "$HOME/.cargo/bin/rustup" component add rust-src --toolchain nightly
+
+      - name: Install cargo-3ds
+        run: cargo install --locked --git https://github.com/rust3ds/cargo-3ds
+
+      - name: Build 3DS .3dsx with embedded icon (Steps 7 & 8)
+        working-directory: apps/cuhs-3ds
+        env:
+          DEVKITPRO: /opt/devkitpro
+          DEVKITARM: /opt/devkitpro/devkitARM
+        run: |
+          export PATH="/opt/devkitpro/tools/bin:$PATH"
+          cargo 3ds build --release
+          smdhtool --create "CUHS Hints" "Compact Universal Hint System Reader" "CUHS" icon.png target/armv6k-nintendo-3ds/release/cuhs-3ds.smdh
+          3dsxtool target/armv6k-nintendo-3ds/release/cuhs-3ds.elf target/armv6k-nintendo-3ds/release/cuhs-3ds.3dsx --smdh=target/armv6k-nintendo-3ds/release/cuhs-3ds.smdh
+
+      - name: Upload 3DSX & SMDH artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cuhs-3ds-3dsx
+          path: |
+            apps/cuhs-3ds/target/armv6k-nintendo-3ds/release/*.3dsx
+            apps/cuhs-3ds/target/armv6k-nintendo-3ds/release/*.smdh
+
+  release:
+    name: Publish GitHub Release
+    needs: [cli-tools, psp-viewer, nintendo-3ds-viewer]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download all build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-artifacts
+          merge-multiple: true
+
+      - name: Create Release and attach binaries
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release-artifacts/*

@@ -1,0 +1,12 @@
+[package]
+name = "cuhs-convert-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Step 2: Simple terminal command to convert .uhs files into .cuhs"
+
+[[bin]]
+name = "cuhs-convert"
+path = "src/main.rs"
+
+[dependencies]
+cuhs-converter = { path = "../cuhs-converter" }

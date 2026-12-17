@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/cuhs-format",
+    "crates/cuhs-converter",
+    "crates/cuhs-convert-cli",
+    "crates/cuhs-reader",
+    "crates/cuhs-view-cli",
+]
+# Handheld targets require target-specific toolchains (cargo-psp / cargo-3ds):
+exclude = [
+    "apps/cuhs-psp",
+    "apps/cuhs-3ds",
+]

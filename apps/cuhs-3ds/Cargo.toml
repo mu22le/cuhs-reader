@@ -1,0 +1,15 @@
+[package]
+name = "cuhs-3ds"
+version = "0.1.0"
+edition = "2021"
+description = "Steps 7-8: Nintendo 3DS dual-screen .cuhs viewer + on-device .uhs -> .cuhs converter"
+
+[features]
+default = ["on-device-convert"]
+on-device-convert = ["dep:cuhs-converter"]
+
+[dependencies]
+ctru-rs = { git = "https://github.com/rust3ds/ctru-rs.git" }
+cuhs-format = { path = "../../crates/cuhs-format" }
+cuhs-reader = { path = "../../crates/cuhs-reader" }
+cuhs-converter = { path = "../../crates/cuhs-converter", optional = true }
