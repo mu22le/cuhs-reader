@@ -24,7 +24,7 @@ psp::module!("cuhs_psp", 1, 0);
 
 const GUIDES_DIR: &[u8] = b"ms0:/PSP/GAME/UHSReader/guides\0";
 
-#[derive(Clone, Copy, PartialEq, Eq)]
+#[derive(Clone, Copy)]
 struct ButtonScheme {
     confirm: CtrlButtons,
     cancel: CtrlButtons,
@@ -263,7 +263,7 @@ fn psp_main() {
                     };
                     let out_name = format!("{}.cuhs", stem);
                     let out_path = format!("ms0:/PSP/GAME/UHSReader/guides/{}\0", out_name);
-                    let mut job_done = core::mem::replace(job, ConversionJob::new(&[]));
+                    let job_done = core::mem::replace(job, ConversionJob::new(&[]));
                     let bytes = job_done.take_output();
                     write_entire_psp_file(out_path.as_bytes(), &bytes);
                     if let Some(src) = PspFileSource::open(out_path.as_bytes()) {
