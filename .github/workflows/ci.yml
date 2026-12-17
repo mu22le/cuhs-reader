@@ -74,7 +74,7 @@ jobs:
             apps/cuhs-psp
 
       - name: Install cargo-psp
-        run: cargo install --locked --git https://github.com/overdrivenpotato/rust-psp --rev da1caa7e1c61fc79e2e2ee40b49d10db5ec0639b cargo-psp
+        run: cargo install cargo-psp --locked
 
       - name: Build PSP EBOOT.PBP (Steps 5 & 6)
         working-directory: apps/cuhs-psp
