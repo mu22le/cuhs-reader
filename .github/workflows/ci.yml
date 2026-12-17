@@ -60,10 +60,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Nightly Rust (matches rust-toolchain.toml)
-        uses: dtolnay/rust-toolchain@v1
+      - name: Setup Nightly Rust
+        uses: dtolnay/rust-toolchain@nightly
         with:
-          toolchain: nightly-2024-09-01
           components: rust-src
 
       - name: Cache Cargo dependencies
@@ -102,11 +101,10 @@ jobs:
           apt-get update -y
           apt-get install -y curl build-essential git ca-certificates
 
-      - name: Install Nightly Rust + armv6k-nintendo-3ds target
+      - name: Install Nightly Rust + rust-src for 3DS
         run: |
           curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain nightly
           echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
-          "$HOME/.cargo/bin/rustup" target add armv6k-nintendo-3ds
           "$HOME/.cargo/bin/rustup" component add rust-src --toolchain nightly
 
       - name: Install cargo-3ds

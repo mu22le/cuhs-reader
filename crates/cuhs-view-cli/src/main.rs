@@ -178,7 +178,7 @@ fn run_tui(doc: &mut CuhsDocument<StdFileSource>) -> io::Result<()> {
                         if let Some(entry) = doc.toc.get(index_cursor) {
                             session.jump_to_node(entry.node_index);
                         } else {
-                            *session = ReaderSession::default();
+                            session = ReaderSession::default();
                         }
                         mode = ViewMode::Tree;
                     }
