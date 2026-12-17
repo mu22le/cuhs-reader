@@ -78,7 +78,10 @@ jobs:
 
       - name: Build PSP EBOOT.PBP (Steps 5 & 6)
         working-directory: apps/cuhs-psp
-        run: cargo psp --release
+        run: |
+          cargo fetch
+          cargo build -Z build-std=core,compiler_builtins,alloc,panic_unwind,panic_abort --target mipsel-sony-psp --release
+          cargo psp --release
 
       - name: Upload EBOOT.PBP artifact
         uses: actions/upload-artifact@v4
