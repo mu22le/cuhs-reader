@@ -13,11 +13,7 @@ path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/rust-psp-da1caa7e1c61fc79e2e2
 with open(path, "r", encoding="utf-8") as f:
     content = f.read()
 
-replacement = """use crate::sys::{self, SceSysMemBlockTypes, SceSysMemPartitionId, SceUid};
-use alloc::alloc::{GlobalAlloc, Layout};
-use core::{mem, ptr};
-
-#[repr(C, align(8))]
+replacement = """#[repr(C, align(8))]
 struct BlockHeader {
     size_and_flags: usize, // bit 0: 1 = allocated, 0 = free
     next: *mut BlockHeader,
@@ -164,7 +160,6 @@ unsafe impl GlobalAlloc for SystemAlloc {
 }
 """
 
-# Replace SystemAlloc definition in alloc_impl.rs
 target_start = content.find("/// An allocator that hooks directly into the PSP OS memory allocator.")
 target_end = content.find("#[global_allocator]")
 
