@@ -40,7 +40,12 @@ unsafe fn ensure_heap() -> bool {
             ptr::null_mut(),
         );
         if id.0 >= 0 {
-            HEAP_HEAD = sys::sceKernelGetBlockHeadAddr(id).cast();
+            let head: *mut u8 = sys::sceKernelGetBlockHeadAddr(id).cast();
+            if head.is_null() {
+                sys::sceKernelFreePartitionMemory(id);
+                continue;
+            }
+            HEAP_HEAD = head;
             HEAP_SIZE = size;
             let root = HEAP_HEAD as *mut BlockHeader;
             (*root).size_and_flags = size & !1;
@@ -56,7 +61,7 @@ struct SystemAlloc;
 
 unsafe impl GlobalAlloc for SystemAlloc {
     unsafe fn alloc(&self, layout: Layout) -> *mut u8 {
-        if ensure_heap() && layout.size() < 1024 * 1024 {
+        if ensure_heap() && layout.align() <= 8 && layout.size() < 1024 * 1024 {
             let header_size = mem::size_of::<BlockHeader>();
             let align = layout.align().max(8);
             let needed = (layout.size().max(8) + header_size + (align - 1)) & !(align - 1);
@@ -105,6 +110,10 @@ unsafe impl GlobalAlloc for SystemAlloc {
             return ptr::null_mut();
         }
         let mut ptr: *mut u8 = sys::sceKernelGetBlockHeadAddr(id).cast();
+        if ptr.is_null() {
+            sys::sceKernelFreePartitionMemory(id);
+            return ptr::null_mut();
+        }
         *ptr.cast() = id;
         ptr = ptr.add(mem::size_of::<SceUid>());
         let align_padding = 1 + ptr.add(1).align_offset(layout.align());

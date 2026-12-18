@@ -85,11 +85,11 @@ pub fn decrypt_95a(input: &[u8], key: &[u8], variant2_text: bool) -> String {
         }
         let code_offset = i % key.len();
         let xor_term = if variant2_text {
-            (code_offset as u8).wrapping_add(40)
+            (code_offset as i32) + 40
         } else {
-            (i as u8).wrapping_add(40)
+            (i as i32) + 40
         };
-        let mut val = (b as i32) - ((key[code_offset] ^ xor_term) as i32);
+        let mut val = (b as i32) - ((key[code_offset] as i32) ^ xor_term);
         while val < 32 {
             val += 96;
         }
@@ -160,6 +160,43 @@ fn append_decrypted_88a_line(pool: &mut Vec<u8>, input: &[u8]) {
     pool[len_pos + 1] = len_bytes[1];
 }
 
+fn decrypt_95a_bytes(input: &[u8], key: &[u8], variant2_text: bool, out: &mut Vec<u8>) {
+    if key.is_empty() {
+        out.extend_from_slice(input);
+        return;
+    }
+    for (i, &b) in input.iter().enumerate() {
+        if b < 32 {
+            out.push(b);
+            continue;
+        }
+        let code_offset = i % key.len();
+        let xor_term = if variant2_text {
+            (code_offset as i32) + 40
+        } else {
+            (i as i32) + 40
+        };
+        let mut val = (b as i32) - ((key[code_offset] as i32) ^ xor_term);
+        while val < 32 {
+            val += 96;
+        }
+        out.push(val as u8);
+    }
+}
+
+fn decrypt_88a_bytes(input: &[u8], out: &mut Vec<u8>) {
+    for &b in input {
+        let dec = if b < 32 {
+            b
+        } else if b < 80 {
+            (2u16 * b as u16).saturating_sub(32) as u8
+        } else {
+            (2u16 * b as u16).saturating_sub(127) as u8
+        };
+        out.push(dec);
+    }
+}
+
 fn append_decrypted_95a_line(pool: &mut Vec<u8>, input: &[u8], key: &[u8], variant2_text: bool) {
     if key.is_empty() {
         append_line_to_pool(pool, core::str::from_utf8(input).unwrap_or(""));
@@ -176,11 +213,11 @@ fn append_decrypted_95a_line(pool: &mut Vec<u8>, input: &[u8], key: &[u8], varia
         }
         let code_offset = i % key.len();
         let xor_term = if variant2_text {
-            (code_offset as u8).wrapping_add(40)
+            (code_offset as i32) + 40
         } else {
-            (i as u8).wrapping_add(40)
+            (i as i32) + 40
         };
-        let mut val = (b as i32) - ((key[code_offset] ^ xor_term) as i32);
+        let mut val = (b as i32) - ((key[code_offset] as i32) ^ xor_term);
         while val < 32 {
             val += 96;
         }
@@ -211,14 +248,39 @@ pub struct ConversionJob {
 }
 
 impl ConversionJob {
+    pub fn empty() -> Self {
+        Self {
+            raw: Vec::new(),
+            lines: Vec::new(),
+            cursor: 0,
+            phase: ConversionPhase::Done,
+            key95: None,
+            root: None,
+            flat_nodes: Vec::new(),
+            toc_entries: Vec::new(),
+            string_pool: Vec::new(),
+            output: Vec::new(),
+            is_modern: false,
+        }
+    }
+
     pub fn new(raw_uhs: &[u8]) -> Self {
-        let raw = raw_uhs.to_vec();
-        let mut lines = Vec::new();
+        Self::from_vec(raw_uhs.to_vec())
+    }
+
+    /// Takes ownership of `raw` to avoid duplicating the full `.uhs` buffer on low-RAM devices.
+    pub fn from_vec(raw: Vec<u8>) -> Self {
+        // UHS 91a/95a/96a files terminate the text portion with 0x1A (Ctrl-Z) before binary data.
+        let text_end = raw.iter().position(|&b| b == 0x1A).unwrap_or(raw.len());
+        let text_slice = &raw[..text_end];
+
+        let line_count = text_slice.iter().filter(|&&b| b == b'\n').count() + 1;
+        let mut lines = Vec::with_capacity(line_count);
         let mut start = 0usize;
-        for (i, &b) in raw.iter().enumerate() {
+        for (i, &b) in text_slice.iter().enumerate() {
             if b == b'\n' {
                 let mut end = i;
-                if end > start && raw[end - 1] == b'\r' {
+                if end > start && text_slice[end - 1] == b'\r' {
                     end -= 1;
                 }
                 lines.push(LineSpan {
@@ -228,9 +290,9 @@ impl ConversionJob {
                 start = i + 1;
             }
         }
-        if start < raw.len() {
-            let mut end = raw.len();
-            if end > start && raw[end - 1] == b'\r' {
+        if start < text_slice.len() {
+            let mut end = text_slice.len();
+            if end > start && text_slice[end - 1] == b'\r' {
                 end -= 1;
             }
             lines.push(LineSpan {
@@ -241,18 +303,21 @@ impl ConversionJob {
 
         // Check for "** END OF 88A FORMAT **" marker to distinguish UHS88a vs UHS95a+
         let marker_idx = lines.iter().position(|span| {
-            let slice = &raw[span.start as usize..span.end as usize];
+            let slice = trim_nulls(&raw[span.start as usize..span.end as usize]);
             slice == END_88A_MARKER.as_bytes()
         });
 
-        let (active_lines, is_modern) = match marker_idx {
-            Some(idx) if idx + 1 < lines.len() => (lines[idx + 1..].to_vec(), true),
-            _ => (lines, false),
+        let is_modern = match marker_idx {
+            Some(idx) if idx + 1 < lines.len() => {
+                lines.drain(0..=idx);
+                true
+            }
+            _ => false,
         };
 
         Self {
             raw,
-            lines: active_lines,
+            lines,
             cursor: 0,
             phase: ConversionPhase::Decrypting,
             key95: None,
@@ -447,6 +512,37 @@ fn parse_modern_hunks(
     (node, next_idx, key)
 }
 
+fn trim_nulls(mut s: &[u8]) -> &[u8] {
+    while let Some((&0, rest)) = s.split_first() {
+        s = rest;
+    }
+    while let Some((&0, rest)) = s.split_last() {
+        s = rest;
+    }
+    s
+}
+
+fn flush_hint_batch(batches: &mut Vec<Vec<u8>>, current: &mut Vec<u8>) {
+    if !current.is_empty() {
+        batches.push(core::mem::take(current));
+    }
+}
+
+fn write_hint_batches_to_pool(pool: &mut Vec<u8>, batches: &[Vec<u8>]) -> u32 {
+    if batches.is_empty() {
+        return NO_INDEX;
+    }
+    let payload_offset = start_pool_payload(pool);
+    let count = batches.len().min(u16::MAX as usize) as u16;
+    for batch in batches.iter().take(count as usize) {
+        let len = batch.len().min(u16::MAX as usize) as u16;
+        pool.extend_from_slice(&len.to_le_bytes());
+        pool.extend_from_slice(&batch[..len as usize]);
+    }
+    finish_pool_payload(pool, payload_offset, count);
+    payload_offset
+}
+
 fn parse_hunk_recursive(
     raw: &[u8],
     lines: &[LineSpan],
@@ -458,7 +554,7 @@ fn parse_hunk_recursive(
     if idx >= lines.len() {
         return (None, idx);
     }
-    let header_slice = &raw[lines[idx].start as usize..lines[idx].end as usize];
+    let header_slice = trim_nulls(&raw[lines[idx].start as usize..lines[idx].end as usize]);
     let header_str = core::str::from_utf8(header_slice).unwrap_or("");
     let mut parts = header_str.split_whitespace();
     let count: usize = match parts.next().and_then(|s| s.parse().ok()) {
@@ -471,7 +567,7 @@ fn parse_hunk_recursive(
     match hunk_type {
         "subject" => {
             let label_slice = if idx + 1 < lines.len() {
-                &raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize]
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
             } else {
                 b"Section"
             };
@@ -497,57 +593,108 @@ fn parse_hunk_recursive(
         }
         "nesthint" => {
             let label_slice = if idx + 1 < lines.len() {
-                &raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize]
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
             } else {
                 b"Hint"
             };
             let (label_offset, _) = push_pool_bytes(pool, label_slice);
 
-            let payload_offset = start_pool_payload(pool);
-            let mut hint_count = 0u16;
-            let k = key.as_deref().unwrap_or(&[]);
+            let mut hint_batches: Vec<Vec<u8>> = Vec::new();
+            let mut current_batch: Vec<u8> = Vec::new();
+            let mut children: Vec<ParsedNode> = Vec::new();
 
-            for cur in (idx + 2)..block_end {
-                let hint_slice = &raw[lines[cur].start as usize..lines[cur].end as usize];
-                if hint_slice == b"-" || hint_slice == b"=" {
-                    continue;
+            let mut cur = idx + 2;
+            while cur < block_end {
+                let line_slice = trim_nulls(&raw[lines[cur].start as usize..lines[cur].end as usize]);
+                if line_slice == b"-" {
+                    flush_hint_batch(&mut hint_batches, &mut current_batch);
+                    cur += 1;
+                } else if line_slice == b"=" {
+                    flush_hint_batch(&mut hint_batches, &mut current_batch);
+                    if cur + 1 < block_end {
+                        let (child, next) =
+                            parse_hunk_recursive(raw, lines, cur + 1, pool, key, false);
+                        if let Some(c) = child {
+                            children.push(c);
+                        }
+                        cur = next.max(cur + 2).min(block_end);
+                    } else {
+                        break;
+                    }
+                } else {
+                    if !current_batch.is_empty() {
+                        current_batch.push(b' ');
+                    }
+                    let k = key.as_deref().unwrap_or(&[]);
+                    decrypt_95a_bytes(line_slice, k, false, &mut current_batch);
+                    cur += 1;
                 }
-                append_decrypted_95a_line(pool, hint_slice, k, false);
-                hint_count += 1;
             }
-            finish_pool_payload(pool, payload_offset, hint_count);
+            flush_hint_batch(&mut hint_batches, &mut current_batch);
 
-            (
-                Some(ParsedNode {
-                    node_type: NodeType::Hint,
-                    label_offset,
-                    payload_offset,
-                    children: Vec::new(),
-                }),
-                block_end,
-            )
+            // A nesthint that embeds `=` sub-hunks (such as Episode 2 in Phoenix Wright 2)
+            // acts as a navigable section so it stays visible in the 2-layer TOC and readers.
+            if !children.is_empty() {
+                if !hint_batches.is_empty() {
+                    let payload_offset = write_hint_batches_to_pool(pool, &hint_batches);
+                    let (hints_lbl, _) = push_pool_str(pool, "Hints");
+                    children.insert(
+                        0,
+                        ParsedNode {
+                            node_type: NodeType::Hint,
+                            label_offset: hints_lbl,
+                            payload_offset,
+                            children: Vec::new(),
+                        },
+                    );
+                }
+                (
+                    Some(ParsedNode {
+                        node_type: NodeType::Subject,
+                        label_offset,
+                        payload_offset: NO_INDEX,
+                        children,
+                    }),
+                    block_end,
+                )
+            } else {
+                let payload_offset = write_hint_batches_to_pool(pool, &hint_batches);
+                (
+                    Some(ParsedNode {
+                        node_type: NodeType::Hint,
+                        label_offset,
+                        payload_offset,
+                        children: Vec::new(),
+                    }),
+                    block_end,
+                )
+            }
         }
         "hint" => {
             let label_slice = if idx + 1 < lines.len() {
-                &raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize]
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
             } else {
                 b"Hint"
             };
             let (label_offset, _) = push_pool_bytes(pool, label_slice);
 
-            let payload_offset = start_pool_payload(pool);
-            let mut hint_count = 0u16;
+            let mut hint_batches: Vec<Vec<u8>> = Vec::new();
+            let mut current_batch: Vec<u8> = Vec::new();
 
             for cur in (idx + 2)..block_end {
-                let hint_slice = &raw[lines[cur].start as usize..lines[cur].end as usize];
+                let hint_slice = trim_nulls(&raw[lines[cur].start as usize..lines[cur].end as usize]);
                 if hint_slice == b"-" {
+                    flush_hint_batch(&mut hint_batches, &mut current_batch);
                     continue;
                 }
-                append_decrypted_88a_line(pool, hint_slice);
-                hint_count += 1;
+                if !current_batch.is_empty() {
+                    current_batch.push(b' ');
+                }
+                decrypt_88a_bytes(hint_slice, &mut current_batch);
             }
-            finish_pool_payload(pool, payload_offset, hint_count);
+            flush_hint_batch(&mut hint_batches, &mut current_batch);
 
+            let payload_offset = write_hint_batches_to_pool(pool, &hint_batches);
             (
                 Some(ParsedNode {
                     node_type: NodeType::Hint,
@@ -560,7 +707,7 @@ fn parse_hunk_recursive(
         }
         "text" => {
             let label_slice = if idx + 1 < lines.len() {
-                &raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize]
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
             } else {
                 b"Note"
             };
@@ -570,10 +717,67 @@ fn parse_hunk_recursive(
             let mut text_count = 0u16;
             let k = key.as_deref().unwrap_or(&[]);
 
-            for cur in (idx + 2)..block_end {
-                let text_slice = &raw[lines[cur].start as usize..lines[cur].end as usize];
-                append_decrypted_95a_line(pool, text_slice, k, true);
-                text_count += 1;
+            // In UHS 95a/96a, `text` bodies store a pointer line: `000000 0 <offset> <length>`
+            // referencing encrypted bytes located after the 0x1A marker.
+            let mut decoded_from_binary = false;
+            if idx + 2 < block_end {
+                let ptr_slice =
+                    trim_nulls(&raw[lines[idx + 2].start as usize..lines[idx + 2].end as usize]);
+                if let Ok(ptr_str) = core::str::from_utf8(ptr_slice) {
+                    let tokens: Vec<&str> = ptr_str.split_whitespace().collect();
+                    if tokens.len() >= 3 {
+                        if let (Ok(offset), Ok(length)) = (
+                            tokens[tokens.len() - 2].parse::<usize>(),
+                            tokens[tokens.len() - 1].parse::<usize>(),
+                        ) {
+                            if let Some(end) = offset.checked_add(length) {
+                                if end <= raw.len() {
+                                    decoded_from_binary = true;
+                                    let blob = &raw[offset..end];
+                                    let mut start = 0usize;
+                                    for (i, &b) in blob.iter().enumerate() {
+                                        if b == b'\n' {
+                                            let mut line_end = i;
+                                            if line_end > start && blob[line_end - 1] == b'\r' {
+                                                line_end -= 1;
+                                            }
+                                            append_decrypted_95a_line(
+                                                pool,
+                                                &blob[start..line_end],
+                                                k,
+                                                true,
+                                            );
+                                            text_count = text_count.saturating_add(1);
+                                            start = i + 1;
+                                        }
+                                    }
+                                    if start < blob.len() {
+                                        let mut line_end = blob.len();
+                                        if line_end > start && blob[line_end - 1] == b'\r' {
+                                            line_end -= 1;
+                                        }
+                                        append_decrypted_95a_line(
+                                            pool,
+                                            &blob[start..line_end],
+                                            k,
+                                            true,
+                                        );
+                                        text_count = text_count.saturating_add(1);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if !decoded_from_binary {
+                for cur in (idx + 2)..block_end {
+                    let text_slice =
+                        trim_nulls(&raw[lines[cur].start as usize..lines[cur].end as usize]);
+                    append_decrypted_95a_line(pool, text_slice, k, true);
+                    text_count = text_count.saturating_add(1);
+                }
             }
             finish_pool_payload(pool, payload_offset, text_count);
 
@@ -587,9 +791,36 @@ fn parse_hunk_recursive(
                 block_end,
             )
         }
+        "credit" => {
+            let label_slice = if idx + 1 < lines.len() {
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
+            } else {
+                b"Credits"
+            };
+            let (label_offset, _) = push_pool_bytes(pool, label_slice);
+            let payload_offset = start_pool_payload(pool);
+            let mut line_count = 0u16;
+            for cur in (idx + 2)..block_end {
+                let line_slice = trim_nulls(&raw[lines[cur].start as usize..lines[cur].end as usize]);
+                let len = line_slice.len().min(u16::MAX as usize) as u16;
+                pool.extend_from_slice(&len.to_le_bytes());
+                pool.extend_from_slice(&line_slice[..len as usize]);
+                line_count = line_count.saturating_add(1);
+            }
+            finish_pool_payload(pool, payload_offset, line_count);
+            (
+                Some(ParsedNode {
+                    node_type: NodeType::Text,
+                    label_offset,
+                    payload_offset,
+                    children: Vec::new(),
+                }),
+                block_end,
+            )
+        }
         "link" => {
             let label_slice = if idx + 1 < lines.len() {
-                &raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize]
+                trim_nulls(&raw[lines[idx + 1].start as usize..lines[idx + 1].end as usize])
             } else {
                 b"Link"
             };
@@ -736,6 +967,29 @@ fn serialize_cuhs(toc: &[TocEntry], nodes: &[NodeRecord], pool: &[u8]) -> Vec<u8
 #[cfg(test)]
 mod tests {
     use super::*;
+    use alloc::format;
+
+    fn encrypt_95a(input: &[u8], key: &[u8], variant2_text: bool) -> String {
+        let mut out = String::with_capacity(input.len());
+        for (i, &b) in input.iter().enumerate() {
+            if b < 32 {
+                out.push(b as char);
+                continue;
+            }
+            let code_offset = i % key.len();
+            let xor_term = if variant2_text {
+                (code_offset as i32) + 40
+            } else {
+                (i as i32) + 40
+            };
+            let mut val = (b as i32) + ((key[code_offset] as i32) ^ xor_term);
+            while val > 127 {
+                val -= 96;
+            }
+            out.push((val as u8) as char);
+        }
+        out
+    }
 
     #[test]
     fn test_88a_cipher_roundtrip_examples() {
@@ -747,5 +1001,77 @@ mod tests {
     fn test_95a_key_and_convert() {
         let key = derive_95a_key(b"Test Game");
         assert_eq!(key.len(), 9);
+    }
+
+    #[test]
+    fn test_nesthint_with_embedded_subjects_appears_in_toc() {
+        let title = "Phoenix Wright Ace Attorney: Justice For All";
+        let key = derive_95a_key(title.as_bytes());
+        let intro_enc = encrypt_95a(b"Intro hint line", &key, false);
+        let hint_enc = encrypt_95a(b"Present the badge", &key, false);
+        let text_line1 = encrypt_95a(b"About these hints", &key, true);
+        let text_line2 = encrypt_95a(b"Author: Test", &key, true);
+        let text_enc = format!("{text_line1}\r\n{text_line2}");
+
+        let mut text_section = String::new();
+        text_section.push_str("UHS\r\n");
+        text_section.push_str("Legacy header\r\n");
+        text_section.push_str("** END OF 88A FORMAT **\r\n");
+        // Root subject: 2 header + Ep1 (3) + Ep2 nesthint (10) + Ep3 (3) + text (3) = 21 lines
+        text_section.push_str("21 subject\r\n");
+        text_section.push_str(title);
+        text_section.push_str("\r\n");
+        // Ep1: 3 lines
+        text_section.push_str("3 subject\r\n");
+        text_section.push_str("Episode 1: The Lost Turnabout\r\n");
+        text_section.push_str("1 blank\r\n");
+        // Ep2: nesthint containing intro text + '=' embedded subject (Day 1): 10 lines
+        text_section.push_str("10 nesthint\r\n");
+        text_section.push_str("Episode 2: Reunion, and Turnabout\r\n");
+        text_section.push_str(&intro_enc);
+        text_section.push_str("\r\n=\r\n");
+        text_section.push_str("6 subject\r\n");
+        text_section.push_str("Day 1: June 19\r\n");
+        text_section.push_str("4 nesthint\r\n");
+        text_section.push_str("What do I do?\r\n");
+        text_section.push_str(&hint_enc);
+        text_section.push_str("\r\n-\r\n");
+        // Ep3: 3 lines
+        text_section.push_str("3 subject\r\n");
+        text_section.push_str("Episode 3: Turnabout Big Top\r\n");
+        text_section.push_str("1 blank\r\n");
+
+        // Binary text hunk pointer line (we compute offset right after writing text_section + 0x1A)
+        let placeholder = format!("3 text\r\nAbout\r\n000000 0 {:06} {:04}\r\n", 0, text_enc.len());
+        let blob_offset = text_section.len() + placeholder.len() + 1;
+        text_section.push_str(&format!(
+            "3 text\r\nAbout\r\n000000 0 {:06} {:04}\r\n",
+            blob_offset,
+            text_enc.len()
+        ));
+
+        let mut raw = text_section.into_bytes();
+        raw.push(0x1A);
+        raw.extend_from_slice(text_enc.as_bytes());
+
+        let mut job = ConversionJob::from_vec(raw);
+        while job.step(128).phase != ConversionPhase::Done {}
+        let (toc_count, _node_count) = job.stats();
+        let output = job.take_output();
+        assert!(!output.is_empty());
+        // Expect Ep1 (d1), Ep2 (d1), Day 1 (d2), Ep3 (d1) => 4 TOC entries
+        assert_eq!(toc_count, 4);
+        assert!(output
+            .windows(b"Episode 2: Reunion, and Turnabout".len())
+            .any(|w| w == b"Episode 2: Reunion, and Turnabout"));
+        assert!(output
+            .windows(b"Intro hint line".len())
+            .any(|w| w == b"Intro hint line"));
+        assert!(output
+            .windows(b"Present the badge".len())
+            .any(|w| w == b"Present the badge"));
+        assert!(output
+            .windows(b"Author: Test".len())
+            .any(|w| w == b"Author: Test"));
     }
 }

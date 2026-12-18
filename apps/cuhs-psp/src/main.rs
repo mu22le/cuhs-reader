@@ -515,7 +515,7 @@ fn psp_main() {
                     if let Some(raw) = read_entire_psp_file(path.as_bytes()) {
                         screen = PspScreen::Converting {
                             filename: filename.clone(),
-                            job: ConversionJob::new(&raw),
+                            job: ConversionJob::from_vec(raw),
                             last_percent: 255,
                         };
                     } else {
@@ -566,7 +566,7 @@ fn psp_main() {
                     };
                     let out_name = format!("{}.cuhs", stem);
                     let out_path = format!("ms0:/PSP/GAME/UHSReader/guides/{}\0", out_name);
-                    let job_done = core::mem::replace(job, ConversionJob::new(&[]));
+                    let job_done = core::mem::replace(job, ConversionJob::empty());
                     let bytes = job_done.take_output();
                     if !write_entire_psp_file(out_path.as_bytes(), &bytes) {
                         screen = PspScreen::FileChooser {

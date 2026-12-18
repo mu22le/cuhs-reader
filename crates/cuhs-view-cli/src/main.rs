@@ -176,11 +176,21 @@ fn run_tui(doc: &mut CuhsDocument<StdFileSource>) -> io::Result<()> {
                 KeyCode::Right | KeyCode::Enter => match mode {
                     ViewMode::Index => {
                         if let Some(entry) = doc.toc.get(index_cursor) {
-                            session.jump_to_node(entry.node_index);
+                            let target = entry.node_index;
+                            session.jump_to_node(target);
+                            let is_leaf = doc
+                                .read_node(target)
+                                .map(|n| matches!(n.node_type, NodeType::Hint | NodeType::Text))
+                                .unwrap_or(false);
+                            mode = if is_leaf {
+                                ViewMode::Hint
+                            } else {
+                                ViewMode::Tree
+                            };
                         } else {
                             session = ReaderSession::default();
+                            mode = ViewMode::Tree;
                         }
-                        mode = ViewMode::Tree;
                     }
                     ViewMode::Tree => {
                         let children = doc.read_children(session.current_node).unwrap_or_default();

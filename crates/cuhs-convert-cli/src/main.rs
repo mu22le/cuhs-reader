@@ -28,7 +28,7 @@ fn main() {
         }
     };
 
-    let mut job = ConversionJob::new(&raw_bytes);
+    let mut job = ConversionJob::from_vec(raw_bytes);
     loop {
         let progress = job.step(128);
         let label = match progress.phase {

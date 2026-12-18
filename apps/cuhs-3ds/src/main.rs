@@ -213,7 +213,7 @@ fn main() {
                     if let Ok(raw) = fs::read(&entry.path) {
                         state = DsScreen::Converting {
                             entry: entry.clone(),
-                            job: ConversionJob::new(&raw),
+                            job: ConversionJob::from_vec(raw),
                         };
                         dirty = true;
                     }
@@ -240,7 +240,7 @@ fn main() {
                     dirty = true;
                 } else if progress.phase == ConversionPhase::Done {
                     let out_path = entry.path.with_extension("cuhs");
-                    let done = std::mem::replace(job, ConversionJob::new(&[]));
+                    let done = std::mem::replace(job, ConversionJob::empty());
                     let _ = fs::write(&out_path, done.take_output());
                     if let Ok(f) = File::open(&out_path) {
                         if let Ok(doc) = CuhsDocument::open(DsFileSource(f)) {
