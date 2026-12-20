@@ -1,0 +1,3240 @@
+{
+  "updated_at": "2026-12-20T10:10:52.276644+00:00",
+  "count": 539,
+  "guides": [
+    {
+      "title": "The 11th Hour",
+      "url": "https://www.uhs-hints.com/uhsweb/11thhour",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=11thhour.zip"
+    },
+    {
+      "title": "The 7th Guest",
+      "url": "https://www.uhs-hints.com/uhsweb/t7g",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=t7g.zip"
+    },
+    {
+      "title": "The Abbey (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/murderintheabbey",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=murderintheabbey.zip"
+    },
+    {
+      "title": "The Abyss: Incident at Europa",
+      "url": "https://www.uhs-hints.com/uhsweb/europa",
+      "author": "Jeanne Muse (updated 08-Sep-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=europa.zip"
+    },
+    {
+      "title": "Adventure 660",
+      "url": "https://www.uhs-hints.com/uhsweb/adv660",
+      "author": "Arthur DiBianca",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=adv660.zip"
+    },
+    {
+      "title": "Adventure at the Chateau D'Or",
+      "url": "https://www.uhs-hints.com/uhsweb/chateau",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=chateau.zip"
+    },
+    {
+      "title": "The Adventures of Willy Beamish",
+      "url": "https://www.uhs-hints.com/uhsweb/willy",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=willy.zip"
+    },
+    {
+      "title": "Agatha Christie: And Then There Were None (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/attwn",
+      "author": "Lynn Hendricks (updated 29-Mar-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=attwn.zip"
+    },
+    {
+      "title": "Agatha Christie: Evil Under the Sun",
+      "url": "https://www.uhs-hints.com/uhsweb/euts",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=euts.zip"
+    },
+    {
+      "title": "Agatha Christie: Murder on the Orient Express",
+      "url": "https://www.uhs-hints.com/uhsweb/motoe",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=motoe.zip"
+    },
+    {
+      "title": "AGON",
+      "url": "https://www.uhs-hints.com/uhsweb/agon",
+      "author": "Daniel Schepler",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=agon.zip"
+    },
+    {
+      "title": "Airline Tycoon: First Class",
+      "url": "https://www.uhs-hints.com/uhsweb/at-1stcl",
+      "author": "Steven Wong (updated 07-Jul-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=at-1stcl.zip"
+    },
+    {
+      "title": "Al Emmo and the Lost Dutchman's Mine",
+      "url": "https://www.uhs-hints.com/uhsweb/alemmo",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alemmo.zip"
+    },
+    {
+      "title": "Alfred Hitchcock Presents: The Final Cut (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/finalcut",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=finalcut.zip"
+    },
+    {
+      "title": "Alone in the Dark",
+      "url": "https://www.uhs-hints.com/uhsweb/alone",
+      "author": "Leonardo Drago",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alone.zip"
+    },
+    {
+      "title": "Alone in the Dark 2",
+      "url": "https://www.uhs-hints.com/uhsweb/alone2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alone2.zip"
+    },
+    {
+      "title": "Alone in the Dark 3",
+      "url": "https://www.uhs-hints.com/uhsweb/alone3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alone3.zip"
+    },
+    {
+      "title": "Alone in the Dark 4: The New Nightmare",
+      "url": "https://www.uhs-hints.com/uhsweb/alone4",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alone4.zip"
+    },
+    {
+      "title": "Amerzone: The Explorer's Legacy",
+      "url": "https://www.uhs-hints.com/uhsweb/amerzone",
+      "author": "Jeanne Muse (updated 08-Aug-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=amerzone.zip"
+    },
+    {
+      "title": "Anachronox",
+      "url": "https://www.uhs-hints.com/uhsweb/anach",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=anach.zip"
+    },
+    {
+      "title": "Ankh",
+      "url": "https://www.uhs-hints.com/uhsweb/ankh",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ankh.zip"
+    },
+    {
+      "title": "Ankh 2: Heart of Osiris",
+      "url": "https://www.uhs-hints.com/uhsweb/ankh2",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ankh2.zip"
+    },
+    {
+      "title": "Ankh 3: Battle of the Gods",
+      "url": "https://www.uhs-hints.com/uhsweb/ankh3",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ankh3.zip"
+    },
+    {
+      "title": "Apollo Justice: Ace Attorney",
+      "url": "https://www.uhs-hints.com/uhsweb/apollo-justice",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=apollo-justice.zip"
+    },
+    {
+      "title": "Arcania: Gothic 4",
+      "url": "https://www.uhs-hints.com/uhsweb/arcania",
+      "author": "Stanley Dunigan (updated 06-Mar-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=arcania.zip"
+    },
+    {
+      "title": "Arcanum: Of Steamworks and Magick Obscura",
+      "url": "https://www.uhs-hints.com/uhsweb/arcanum",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=arcanum.zip"
+    },
+    {
+      "title": "Armed & Delirious",
+      "url": "https://www.uhs-hints.com/uhsweb/armeddel",
+      "author": "Len Green",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=armeddel.zip"
+    },
+    {
+      "title": "The Arrangement",
+      "url": "https://www.uhs-hints.com/uhsweb/arrangmt",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=arrangmt.zip"
+    },
+    {
+      "title": "Art of Murder 2: Hunt for the Puppeteer",
+      "url": "https://www.uhs-hints.com/uhsweb/artofmurder2",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=artofmurder2.zip"
+    },
+    {
+      "title": "Art of Murder 3: Cards of Destiny",
+      "url": "https://www.uhs-hints.com/uhsweb/aom3",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=aom3.zip"
+    },
+    {
+      "title": "Art of Murder: FBI Confidential",
+      "url": "https://www.uhs-hints.com/uhsweb/artofmurder",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=artofmurder.zip"
+    },
+    {
+      "title": "Arx Fatalis",
+      "url": "https://www.uhs-hints.com/uhsweb/arxfatal",
+      "author": "Paul Connelly",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=arxfatal.zip"
+    },
+    {
+      "title": "Atlantis 4 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/atlant4",
+      "author": "Christine Nicodem",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=atlant4.zip"
+    },
+    {
+      "title": "Atlantis II (Beyond Atlantis)",
+      "url": "https://www.uhs-hints.com/uhsweb/atlant2",
+      "author": "Jeanne Muse (updated 06-Sep-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=atlant2.zip"
+    },
+    {
+      "title": "Atlantis III (Beyond Atlantis 2)",
+      "url": "https://www.uhs-hints.com/uhsweb/atlant3",
+      "author": "Jeanne Muse (updated 14-Jan-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=atlant3.zip"
+    },
+    {
+      "title": "Aura: Fate of the Ages",
+      "url": "https://www.uhs-hints.com/uhsweb/aura",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=aura.zip"
+    },
+    {
+      "title": "Azrael's Tear",
+      "url": "https://www.uhs-hints.com/uhsweb/azrael",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=azrael.zip"
+    },
+    {
+      "title": "Bad Mojo",
+      "url": "https://www.uhs-hints.com/uhsweb/badmojo",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=badmojo.zip"
+    },
+    {
+      "title": "Baldur's Gate",
+      "url": "https://www.uhs-hints.com/uhsweb/baldursg",
+      "author": "Gene Davison",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=baldursg.zip"
+    },
+    {
+      "title": "Baldur's Gate II: Shadows of Amn",
+      "url": "https://www.uhs-hints.com/uhsweb/bg2",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bg2.zip"
+    },
+    {
+      "title": "Baldur's Gate II: Throne of Bhaal",
+      "url": "https://www.uhs-hints.com/uhsweb/bg2tob",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bg2tob.zip"
+    },
+    {
+      "title": "Barrow Hill",
+      "url": "https://www.uhs-hints.com/uhsweb/barrowhill",
+      "author": "Stanley Dunigan (updated 08-Nov-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=barrowhill.zip"
+    },
+    {
+      "title": "Beavis And Butt-Head Do U",
+      "url": "https://www.uhs-hints.com/uhsweb/bnbdou",
+      "author": "Patrick Fass",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bnbdou.zip"
+    },
+    {
+      "title": "Beavis and Butt-head in Virtual Stupidity",
+      "url": "https://www.uhs-hints.com/uhsweb/bb",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bb.zip"
+    },
+    {
+      "title": "Belief and Betrayal",
+      "url": "https://www.uhs-hints.com/uhsweb/belief",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=belief.zip"
+    },
+    {
+      "title": "Beneath a Steel Sky",
+      "url": "https://www.uhs-hints.com/uhsweb/steelsky",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=steelsky.zip"
+    },
+    {
+      "title": "Beyond Good & Evil",
+      "url": "https://www.uhs-hints.com/uhsweb/bge",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bge.zip"
+    },
+    {
+      "title": "Beyond Time",
+      "url": "https://www.uhs-hints.com/uhsweb/beyond",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=beyond.zip"
+    },
+    {
+      "title": "Bioforge",
+      "url": "https://www.uhs-hints.com/uhsweb/bioforge",
+      "author": "Jason Strautman and Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bioforge.zip"
+    },
+    {
+      "title": "Bioshock",
+      "url": "https://www.uhs-hints.com/uhsweb/bioshock",
+      "author": "Stanley Dunigan (updated 28-Jun-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bioshock.zip"
+    },
+    {
+      "title": "Bioshock 2",
+      "url": "https://www.uhs-hints.com/uhsweb/bioshock2",
+      "author": "Stanley Dunigan (updated 13-Jun-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bioshock2.zip"
+    },
+    {
+      "title": "The Black Cauldron",
+      "url": "https://www.uhs-hints.com/uhsweb/bc",
+      "author": "Joseph Davies",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bc.zip"
+    },
+    {
+      "title": "Black Dahlia",
+      "url": "https://www.uhs-hints.com/uhsweb/bdahlia",
+      "author": "Jeanne Muse (updated 09-Oct-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bdahlia.zip"
+    },
+    {
+      "title": "The Black Mirror",
+      "url": "https://www.uhs-hints.com/uhsweb/blmirror",
+      "author": "Stanley E. Dunigan (updated 26-May-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blmirror.zip"
+    },
+    {
+      "title": "Black Mirror II",
+      "url": "https://www.uhs-hints.com/uhsweb/blackmirror2",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackmirror2.zip"
+    },
+    {
+      "title": "Black Mirror III",
+      "url": "https://www.uhs-hints.com/uhsweb/blackmirror3",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackmirror3.zip"
+    },
+    {
+      "title": "Blackstone Chronicles",
+      "url": "https://www.uhs-hints.com/uhsweb/blackst",
+      "author": "Robert Norton (updated 01-Jan-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackst.zip"
+    },
+    {
+      "title": "Blackwell 1: Legacy",
+      "url": "https://www.uhs-hints.com/uhsweb/blackwell1",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackwell1.zip"
+    },
+    {
+      "title": "Blackwell 2: Unbound",
+      "url": "https://www.uhs-hints.com/uhsweb/blackwell2",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackwell2.zip"
+    },
+    {
+      "title": "Blackwell 3: Convergence",
+      "url": "https://www.uhs-hints.com/uhsweb/blackwell3",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackwell3.zip"
+    },
+    {
+      "title": "Blackwell 4: Deception",
+      "url": "https://www.uhs-hints.com/uhsweb/blackwell4",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackwell4.zip"
+    },
+    {
+      "title": "Blackwell 5: Epiphany",
+      "url": "https://www.uhs-hints.com/uhsweb/blackwell5",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blackwell5.zip"
+    },
+    {
+      "title": "Blade Runner",
+      "url": "https://www.uhs-hints.com/uhsweb/blade",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blade.zip"
+    },
+    {
+      "title": "Blair Witch Volume 1: Rustin Parr",
+      "url": "https://www.uhs-hints.com/uhsweb/blair1",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blair1.zip"
+    },
+    {
+      "title": "Blair Witch Volume 2: The Legend of Coffin Rock",
+      "url": "https://www.uhs-hints.com/uhsweb/blair2",
+      "author": "Iza Peszek",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blair2.zip"
+    },
+    {
+      "title": "Bloodlines (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/bloodlines",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bloodlines.zip"
+    },
+    {
+      "title": "Bloodmoon (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/bloodmn",
+      "author": "Stanley Dunigan (updated 04-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bloodmn.zip"
+    },
+    {
+      "title": "Blue Force",
+      "url": "https://www.uhs-hints.com/uhsweb/bluforce",
+      "author": "Len Green",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bluforce.zip"
+    },
+    {
+      "title": "Blue Heat",
+      "url": "https://www.uhs-hints.com/uhsweb/blueheat",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=blueheat.zip"
+    },
+    {
+      "title": "Broken Steel (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout3-addons",
+      "author": "Stanley Dunigan (updated 23-Jun-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout3-addons.zip"
+    },
+    {
+      "title": "Broken Sword II: The Smoking Mirror",
+      "url": "https://www.uhs-hints.com/uhsweb/bsword2",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bsword2.zip"
+    },
+    {
+      "title": "Broken Sword III: The Sleeping Dragon",
+      "url": "https://www.uhs-hints.com/uhsweb/bsword3",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr. (updated 22-Nov-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bsword3.zip"
+    },
+    {
+      "title": "Broken Sword 5",
+      "url": "https://www.uhs-hints.com/uhsweb/broken-sword5",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=broken-sword5.zip"
+    },
+    {
+      "title": "Broken Sword: Shadow Of The Templars (Director's Cut)",
+      "url": "https://www.uhs-hints.com/uhsweb/brokensword-dc",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=brokensword-dc.zip"
+    },
+    {
+      "title": "Broken Sword: The Angel of Death (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/bsword4",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bsword4.zip"
+    },
+    {
+      "title": "Broken Sword: The Shadow of the Templars (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/circle",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=circle.zip"
+    },
+    {
+      "title": "Bureau 13",
+      "url": "https://www.uhs-hints.com/uhsweb/bureau13",
+      "author": "Stijn Colen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bureau13.zip"
+    },
+    {
+      "title": "Bureaucracy",
+      "url": "https://www.uhs-hints.com/uhsweb/bureaucr",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bureaucr.zip"
+    },
+    {
+      "title": "Buried in Time: The Journeyman Project 2",
+      "url": "https://www.uhs-hints.com/uhsweb/bit",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=bit.zip"
+    },
+    {
+      "title": "Callahan's Crosstime Saloon",
+      "url": "https://www.uhs-hints.com/uhsweb/callahan",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=callahan.zip"
+    },
+    {
+      "title": "The Cameron Files: Pharaoh's Curse",
+      "url": "https://www.uhs-hints.com/uhsweb/cameron2",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 15-Jan-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cameron2.zip"
+    },
+    {
+      "title": "The Cameron Files: Secret at Loch Ness",
+      "url": "https://www.uhs-hints.com/uhsweb/cameron",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 27-Dec-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cameron.zip"
+    },
+    {
+      "title": "Ceville",
+      "url": "https://www.uhs-hints.com/uhsweb/ceville",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ceville.zip"
+    },
+    {
+      "title": "Chronomaster",
+      "url": "https://www.uhs-hints.com/uhsweb/chrono",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=chrono.zip"
+    },
+    {
+      "title": "Civilization II",
+      "url": "https://www.uhs-hints.com/uhsweb/civ2",
+      "author": "Greg Galon",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=civ2.zip"
+    },
+    {
+      "title": "ClanDestiny",
+      "url": "https://www.uhs-hints.com/uhsweb/clandest",
+      "author": "Jordi Kroon",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=clandest.zip"
+    },
+    {
+      "title": "Cleopatra: A Queen's Destiny",
+      "url": "https://www.uhs-hints.com/uhsweb/cleopatra",
+      "author": "Jan-Willem Willebrands",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cleopatra.zip"
+    },
+    {
+      "title": "The Colonel's Bequest",
+      "url": "https://www.uhs-hints.com/uhsweb/cb",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cb.zip"
+    },
+    {
+      "title": "Companions of Xanth",
+      "url": "https://www.uhs-hints.com/uhsweb/xanth",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=xanth.zip"
+    },
+    {
+      "title": "Complete Waste of Time",
+      "url": "https://www.uhs-hints.com/uhsweb/cwot",
+      "author": "Betty Pietro",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cwot.zip"
+    },
+    {
+      "title": "Conquests of the Longbow",
+      "url": "https://www.uhs-hints.com/uhsweb/robin",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=robin.zip"
+    },
+    {
+      "title": "Conspiracies",
+      "url": "https://www.uhs-hints.com/uhsweb/conspire",
+      "author": "Stanley E. Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=conspire.zip"
+    },
+    {
+      "title": "Cracking The Conspiracy",
+      "url": "https://www.uhs-hints.com/uhsweb/crackcon",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=crackcon.zip"
+    },
+    {
+      "title": "Crime Stories: From the Files of Martin Mystere",
+      "url": "https://www.uhs-hints.com/uhsweb/crimestories",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=crimestories.zip"
+    },
+    {
+      "title": "The Crystal Key",
+      "url": "https://www.uhs-hints.com/uhsweb/crystkey",
+      "author": "Jeanne W. Muse (updated 26-Aug-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=crystkey.zip"
+    },
+    {
+      "title": "Crystal Key 2:  The Far Realm",
+      "url": "https://www.uhs-hints.com/uhsweb/cryskey2",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cryskey2.zip"
+    },
+    {
+      "title": "CSI: 3 Dimensions of Murder",
+      "url": "https://www.uhs-hints.com/uhsweb/csi3",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=csi3.zip"
+    },
+    {
+      "title": "Culpa Innata",
+      "url": "https://www.uhs-hints.com/uhsweb/culpa-innata",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=culpa-innata.zip"
+    },
+    {
+      "title": "Curse of Atlantis: Thorgal's Quest",
+      "url": "https://www.uhs-hints.com/uhsweb/thorgal",
+      "author": "Stanley E. Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=thorgal.zip"
+    },
+    {
+      "title": "The Curse of Monkey Island",
+      "url": "https://www.uhs-hints.com/uhsweb/monkey3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=monkey3.zip"
+    },
+    {
+      "title": "Cydonia",
+      "url": "https://www.uhs-hints.com/uhsweb/cydonia",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cydonia.zip"
+    },
+    {
+      "title": "Daemonica",
+      "url": "https://www.uhs-hints.com/uhsweb/daemonica",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=daemonica.zip"
+    },
+    {
+      "title": "The Dagger of Amon Ra",
+      "url": "https://www.uhs-hints.com/uhsweb/lb2",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lb2.zip"
+    },
+    {
+      "title": "The Dame was Loaded",
+      "url": "https://www.uhs-hints.com/uhsweb/dame",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dame.zip"
+    },
+    {
+      "title": "Daria's Inferno",
+      "url": "https://www.uhs-hints.com/uhsweb/dariainf",
+      "author": "C.E. Forman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dariainf.zip"
+    },
+    {
+      "title": "Dark Earth",
+      "url": "https://www.uhs-hints.com/uhsweb/dkearth",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dkearth.zip"
+    },
+    {
+      "title": "The Dark Eye",
+      "url": "https://www.uhs-hints.com/uhsweb/darkeye",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=darkeye.zip"
+    },
+    {
+      "title": "Dark Fall",
+      "url": "https://www.uhs-hints.com/uhsweb/darkfall",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=darkfall.zip"
+    },
+    {
+      "title": "Dark Fall II: Lights Out",
+      "url": "https://www.uhs-hints.com/uhsweb/darkfall2",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=darkfall2.zip"
+    },
+    {
+      "title": "Dark Forces",
+      "url": "https://www.uhs-hints.com/uhsweb/darkforc",
+      "author": "Kurt Kalata and Paul O'Keefe",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=darkforc.zip"
+    },
+    {
+      "title": "Dark Side of the Moon",
+      "url": "https://www.uhs-hints.com/uhsweb/dsom",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dsom.zip"
+    },
+    {
+      "title": "Day of the Tentacle",
+      "url": "https://www.uhs-hints.com/uhsweb/dott",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dott.zip"
+    },
+    {
+      "title": "Deadline",
+      "url": "https://www.uhs-hints.com/uhsweb/deadline",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=deadline.zip"
+    },
+    {
+      "title": "Deja Vu I",
+      "url": "https://www.uhs-hints.com/uhsweb/dejavu",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dejavu.zip"
+    },
+    {
+      "title": "Deja Vu 2",
+      "url": "https://www.uhs-hints.com/uhsweb/dejavu2",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dejavu2.zip"
+    },
+    {
+      "title": "Demon's Tomb: The Awakening",
+      "url": "https://www.uhs-hints.com/uhsweb/dtomb",
+      "author": "C.E. Forman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dtomb.zip"
+    },
+    {
+      "title": "Destination: Treasure Island",
+      "url": "https://www.uhs-hints.com/uhsweb/treasureisland",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=treasureisland.zip"
+    },
+    {
+      "title": "Deus Ex",
+      "url": "https://www.uhs-hints.com/uhsweb/deus-ex",
+      "author": "Richard Cobbett",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=deus-ex.zip"
+    },
+    {
+      "title": "Deus Ex: Human Revolution",
+      "url": "https://www.uhs-hints.com/uhsweb/deus-ex3",
+      "author": "Stanley Dunigan (updated 22-Nov-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=deus-ex3.zip"
+    },
+    {
+      "title": "Diablo II",
+      "url": "https://www.uhs-hints.com/uhsweb/diablo2",
+      "author": "Robert Norton and Gene Davison (updated 02-Aug-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=diablo2.zip"
+    },
+    {
+      "title": "Diablo and Hellfire",
+      "url": "https://www.uhs-hints.com/uhsweb/diablo",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=diablo.zip"
+    },
+    {
+      "title": "The Dig",
+      "url": "https://www.uhs-hints.com/uhsweb/dig",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dig.zip"
+    },
+    {
+      "title": "Dink Smallwood",
+      "url": "https://www.uhs-hints.com/uhsweb/dink",
+      "author": "Michael Madsen (updated 24-Feb-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dink.zip"
+    },
+    {
+      "title": "Discworld",
+      "url": "https://www.uhs-hints.com/uhsweb/discwrld",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=discwrld.zip"
+    },
+    {
+      "title": "Discworld II",
+      "url": "https://www.uhs-hints.com/uhsweb/disc2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=disc2.zip"
+    },
+    {
+      "title": "Discworld 3 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/disc3",
+      "author": "Lynn Hendricks (updated 06-Feb-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=disc3.zip"
+    },
+    {
+      "title": "Doom 3",
+      "url": "https://www.uhs-hints.com/uhsweb/doom3",
+      "author": "Stanley Dunigan (updated 25-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=doom3.zip"
+    },
+    {
+      "title": "Doom 3: Resurrection of Evil",
+      "url": "https://www.uhs-hints.com/uhsweb/doom3-xp1",
+      "author": "Stanley Dunigan (updated 25-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=doom3-xp1.zip"
+    },
+    {
+      "title": "Dracula 3: The Path of the Dragon",
+      "url": "https://www.uhs-hints.com/uhsweb/dracula3",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dracula3.zip"
+    },
+    {
+      "title": "Dracula Resurrection",
+      "url": "https://www.uhs-hints.com/uhsweb/dracres",
+      "author": "Christine Zarubin",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dracres.zip"
+    },
+    {
+      "title": "Dracula Unleashed",
+      "url": "https://www.uhs-hints.com/uhsweb/dracunls",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dracunls.zip"
+    },
+    {
+      "title": "Dracula: Origin",
+      "url": "https://www.uhs-hints.com/uhsweb/dracula-origin",
+      "author": "Luke Charman (updated 30-Mar-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dracula-origin.zip"
+    },
+    {
+      "title": "Dracula: The Last Sanctuary",
+      "url": "https://www.uhs-hints.com/uhsweb/dracula2",
+      "author": "Jason Strautman (updated 02-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dracula2.zip"
+    },
+    {
+      "title": "Dragon Age II",
+      "url": "https://www.uhs-hints.com/uhsweb/dragonage2",
+      "author": "Stanley Dunigan (updated 13-Jun-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dragonage2.zip"
+    },
+    {
+      "title": "Dragon Age: Origins",
+      "url": "https://www.uhs-hints.com/uhsweb/dragonage-origins",
+      "author": "Stanley Dunigan (updated 29-Aug-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dragonage-origins.zip"
+    },
+    {
+      "title": "Dragon Age: Origins - Awakening",
+      "url": "https://www.uhs-hints.com/uhsweb/dragonage-awakening",
+      "author": "Stanley Dunigan (updated 15-Sep-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dragonage-awakening.zip"
+    },
+    {
+      "title": "Dragon Lore",
+      "url": "https://www.uhs-hints.com/uhsweb/draglore",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=draglore.zip"
+    },
+    {
+      "title": "Dragonsphere",
+      "url": "https://www.uhs-hints.com/uhsweb/dsphere",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dsphere.zip"
+    },
+    {
+      "title": "Dreamfall: The Longest Journey",
+      "url": "https://www.uhs-hints.com/uhsweb/dreamfall",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dreamfall.zip"
+    },
+    {
+      "title": "Dreamweb",
+      "url": "https://www.uhs-hints.com/uhsweb/dreamweb",
+      "author": "Chris Frey",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dreamweb.zip"
+    },
+    {
+      "title": "Drowned God",
+      "url": "https://www.uhs-hints.com/uhsweb/drowned",
+      "author": "Gilles Duchesne (updated 24-Mar-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=drowned.zip"
+    },
+    {
+      "title": "Duke Nukem 3D",
+      "url": "https://www.uhs-hints.com/uhsweb/duke3d",
+      "author": "Kurt Kalata and Paul O'Keefe",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=duke3d.zip"
+    },
+    {
+      "title": "Dune 2: The Building of a Dynasty",
+      "url": "https://www.uhs-hints.com/uhsweb/dune2",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dune2.zip"
+    },
+    {
+      "title": "Dungeon Siege",
+      "url": "https://www.uhs-hints.com/uhsweb/dsiege",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dsiege.zip"
+    },
+    {
+      "title": "Echo: Secrets of the Lost Cavern",
+      "url": "https://www.uhs-hints.com/uhsweb/echo",
+      "author": "Frank D. Nicodem, Jr. and Christine Nicodem",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=echo.zip"
+    },
+    {
+      "title": "EcoQuest 2: Lost Secret of the Rainforest",
+      "url": "https://www.uhs-hints.com/uhsweb/eco2",
+      "author": "Alex Burrell",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=eco2.zip"
+    },
+    {
+      "title": "EcoQuest: The Search For Cetus",
+      "url": "https://www.uhs-hints.com/uhsweb/ecoquest",
+      "author": "David Jarrett",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ecoquest.zip"
+    },
+    {
+      "title": "Ecstatica",
+      "url": "https://www.uhs-hints.com/uhsweb/ecstatic",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ecstatic.zip"
+    },
+    {
+      "title": "Egypt 1156 B.C. Tomb of the Pharaoh",
+      "url": "https://www.uhs-hints.com/uhsweb/egypt",
+      "author": "Jeanne Muse (updated 02-Aug-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=egypt.zip"
+    },
+    {
+      "title": "The Egyptian Prophecy: The Fate of Ramses",
+      "url": "https://www.uhs-hints.com/uhsweb/egproph",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=egproph.zip"
+    },
+    {
+      "title": "The Elder Scrolls III: Morrowind",
+      "url": "https://www.uhs-hints.com/uhsweb/morrownd",
+      "author": "Stanley Dunigan (updated 29-Mar-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=morrownd.zip"
+    },
+    {
+      "title": "The Elder Scrolls III: Tribunal",
+      "url": "https://www.uhs-hints.com/uhsweb/tribunal",
+      "author": "Jason Strautman, Stanley Dunigan (updated 04-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tribunal.zip"
+    },
+    {
+      "title": "The Elder Scrolls IV: Knights of the Nine",
+      "url": "https://www.uhs-hints.com/uhsweb/knights9",
+      "author": "Stanley Dunigan (updated 04-May-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=knights9.zip"
+    },
+    {
+      "title": "The Elder Scrolls IV: Oblivion",
+      "url": "https://www.uhs-hints.com/uhsweb/oblivion",
+      "author": "Stanley Dunigan (updated 10-Jan-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=oblivion.zip"
+    },
+    {
+      "title": "The Elder Scrolls IV: Shivering Isles",
+      "url": "https://www.uhs-hints.com/uhsweb/shivisles",
+      "author": "Stanley Dunigan (updated 10-Jan-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shivisles.zip"
+    },
+    {
+      "title": "The Elder Scrolls V: Skyrim",
+      "url": "https://www.uhs-hints.com/uhsweb/skyrim",
+      "author": "Stanley Dunigan (updated 16-Sep-12)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=skyrim.zip"
+    },
+    {
+      "title": "The Elder Scrolls V: Skyrim Game Add-Ons (DLC)",
+      "url": "https://www.uhs-hints.com/uhsweb/skyrim-addons",
+      "author": "Stanley Dunigan (updated 24-Mar-13)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=skyrim-addons.zip"
+    },
+    {
+      "title": "Entomorph: Plague of the Darkfall",
+      "url": "https://www.uhs-hints.com/uhsweb/entomorf",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=entomorf.zip"
+    },
+    {
+      "title": "Escape from Monkey Island",
+      "url": "https://www.uhs-hints.com/uhsweb/monkey4",
+      "author": "Chris Garson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=monkey4.zip"
+    },
+    {
+      "title": "Escape from Monkey Island (French)",
+      "url": "https://www.uhs-hints.com/uhsweb/monkey4f",
+      "author": "Charles-Louis de Maere",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=monkey4f.zip"
+    },
+    {
+      "title": "F.E.A.R.",
+      "url": "https://www.uhs-hints.com/uhsweb/fear",
+      "author": "Stanley Dunigan (updated 16-Feb-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fear.zip"
+    },
+    {
+      "title": "F.E.A.R. 2: Project Origin",
+      "url": "https://www.uhs-hints.com/uhsweb/fear2",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fear2.zip"
+    },
+    {
+      "title": "F.E.A.R. Extraction Point",
+      "url": "https://www.uhs-hints.com/uhsweb/fear-xp1",
+      "author": "Stanley Dunigan (updated 08-Jan-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fear-xp1.zip"
+    },
+    {
+      "title": "Fable",
+      "url": "https://www.uhs-hints.com/uhsweb/fable",
+      "author": "Len Green",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fable.zip"
+    },
+    {
+      "title": "Fable: The Lost Chapters",
+      "url": "https://www.uhs-hints.com/uhsweb/fabletlc",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fabletlc.zip"
+    },
+    {
+      "title": "Fahrenheit (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/indigopr",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=indigopr.zip"
+    },
+    {
+      "title": "Fallout",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout",
+      "author": "Clarence Simpson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout.zip"
+    },
+    {
+      "title": "Fallout 2",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout2.zip"
+    },
+    {
+      "title": "Fallout 3",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout3",
+      "author": "Stanley Dunigan (updated 23-Jun-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout3.zip"
+    },
+    {
+      "title": "Fallout: New Vegas",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout-newvegas",
+      "author": "Stanley Dunigan (updated 11-Dec-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout-newvegas.zip"
+    },
+    {
+      "title": "Fallout: New Vegas Game Add-Ons (DLC)",
+      "url": "https://www.uhs-hints.com/uhsweb/fallout-newvegas-addons",
+      "author": "Stanley Dunigan (updated 22-Nov-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fallout-newvegas-addons.zip"
+    },
+    {
+      "title": "Fantasy World Dizzy",
+      "url": "https://www.uhs-hints.com/uhsweb/dizzy3",
+      "author": "Chris Key",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dizzy3.zip"
+    },
+    {
+      "title": "Faust: The Seven Games of the Soul",
+      "url": "https://www.uhs-hints.com/uhsweb/faust",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=faust.zip"
+    },
+    {
+      "title": "The Feeble Files",
+      "url": "https://www.uhs-hints.com/uhsweb/feeble",
+      "author": "Rohan Shenoy",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=feeble.zip"
+    },
+    {
+      "title": "Fenimore Fillmore: The Westerner (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/wanted",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=wanted.zip"
+    },
+    {
+      "title": "Final Fantasy VII",
+      "url": "https://www.uhs-hints.com/uhsweb/ff7",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ff7.zip"
+    },
+    {
+      "title": "Final Fantasy VIII",
+      "url": "https://www.uhs-hints.com/uhsweb/ff8",
+      "author": "Richard Cobbett",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ff8.zip"
+    },
+    {
+      "title": "Final Fantasy 9",
+      "url": "https://www.uhs-hints.com/uhsweb/ff9",
+      "author": "Louise and Thomas Dop",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ff9.zip"
+    },
+    {
+      "title": "Flight of the Amazon Queen",
+      "url": "https://www.uhs-hints.com/uhsweb/fotaq",
+      "author": "Daniel Schepler",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fotaq.zip"
+    },
+    {
+      "title": "The Forgotten 1: It Begins",
+      "url": "https://www.uhs-hints.com/uhsweb/forgot1",
+      "author": "Christine Zarubin and Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=forgot1.zip"
+    },
+    {
+      "title": "Frankenstein : Through the Eyes of the Monster",
+      "url": "https://www.uhs-hints.com/uhsweb/frank",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=frank.zip"
+    },
+    {
+      "title": "Freddy Pharkas: Frontier Pharmacist",
+      "url": "https://www.uhs-hints.com/uhsweb/fpfp",
+      "author": "Leonardo Drago and Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fpfp.zip"
+    },
+    {
+      "title": "Full Moon in San Francisco",
+      "url": "https://www.uhs-hints.com/uhsweb/fmisf1",
+      "author": "Jeanne W. Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=fmisf1.zip"
+    },
+    {
+      "title": "Gabriel Knight 2: The Beast Within",
+      "url": "https://www.uhs-hints.com/uhsweb/gk2",
+      "author": "Susan Niles",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gk2.zip"
+    },
+    {
+      "title": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned",
+      "url": "https://www.uhs-hints.com/uhsweb/gk3",
+      "author": "Jason Strautman (updated 24-Mar-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gk3.zip"
+    },
+    {
+      "title": "Gabriel Knight: Sins of the Fathers",
+      "url": "https://www.uhs-hints.com/uhsweb/gk",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gk.zip"
+    },
+    {
+      "title": "The Game That Takes Place on a Cruise Ship",
+      "url": "https://www.uhs-hints.com/uhsweb/cruiseship",
+      "author": "Henrik Andersson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=cruiseship.zip"
+    },
+    {
+      "title": "Gilbert Goodmate and the Mushroom of Phungoria",
+      "url": "https://www.uhs-hints.com/uhsweb/gilbgood",
+      "author": "Len Green",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gilbgood.zip"
+    },
+    {
+      "title": "Gobliiins",
+      "url": "https://www.uhs-hints.com/uhsweb/goblins",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=goblins.zip"
+    },
+    {
+      "title": "Gobliins 2",
+      "url": "https://www.uhs-hints.com/uhsweb/goblins2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=goblins2.zip"
+    },
+    {
+      "title": "Goblins Quest 3",
+      "url": "https://www.uhs-hints.com/uhsweb/goblins3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=goblins3.zip"
+    },
+    {
+      "title": "Gold Rush",
+      "url": "https://www.uhs-hints.com/uhsweb/goldrush",
+      "author": "Tim Brooks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=goldrush.zip"
+    },
+    {
+      "title": "Golden Gate",
+      "url": "https://www.uhs-hints.com/uhsweb/ggate",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ggate.zip"
+    },
+    {
+      "title": "Goose Bumps: Attack of the Mutant",
+      "url": "https://www.uhs-hints.com/uhsweb/gbaom",
+      "author": "Matt Duwe",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gbaom.zip"
+    },
+    {
+      "title": "Gothic 3",
+      "url": "https://www.uhs-hints.com/uhsweb/gothic3",
+      "author": "Stanley Dunigan (updated 18-Sep-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gothic3.zip"
+    },
+    {
+      "title": "Gothic 3: Forsaken Gods",
+      "url": "https://www.uhs-hints.com/uhsweb/gothic3x",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=gothic3x.zip"
+    },
+    {
+      "title": "Grim Fandango",
+      "url": "https://www.uhs-hints.com/uhsweb/grimfand",
+      "author": "Jason Strautman (updated 21-May-99)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=grimfand.zip"
+    },
+    {
+      "title": "Half-Life",
+      "url": "https://www.uhs-hints.com/uhsweb/halflife",
+      "author": "Christopher Zacharias and Stanley E. Dunigan (updated 16-Mar-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=halflife.zip"
+    },
+    {
+      "title": "Half-Life 2",
+      "url": "https://www.uhs-hints.com/uhsweb/halflife2",
+      "author": "Stanley Dunigan (updated 05-May-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=halflife2.zip"
+    },
+    {
+      "title": "Half-Life 2: Episode One",
+      "url": "https://www.uhs-hints.com/uhsweb/halflife2-ep1",
+      "author": "Stanley Dunigan (updated 05-May-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=halflife2-ep1.zip"
+    },
+    {
+      "title": "Half-Life 2: Episode Two (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/halflife2-ep2",
+      "author": "Stanley Dunigan (updated 05-Mar-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=halflife2-ep2.zip"
+    },
+    {
+      "title": "Half-Life: Blue Shift",
+      "url": "https://www.uhs-hints.com/uhsweb/hlbshift",
+      "author": "Stanley Dunigan (updated 16-Mar-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hlbshift.zip"
+    },
+    {
+      "title": "Half-Life: Opposing Force",
+      "url": "https://www.uhs-hints.com/uhsweb/hlopfor",
+      "author": "Christopher Zacharias and Stanley E. Dunigan (updated 16-Mar-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hlopfor.zip"
+    },
+    {
+      "title": "The Hand of Fate",
+      "url": "https://www.uhs-hints.com/uhsweb/hof",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hof.zip"
+    },
+    {
+      "title": "The Hardy Boys: The Hidden Theft",
+      "url": "https://www.uhs-hints.com/uhsweb/hardyboys",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hardyboys.zip"
+    },
+    {
+      "title": "Heart of China",
+      "url": "https://www.uhs-hints.com/uhsweb/hoc",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hoc.zip"
+    },
+    {
+      "title": "The Hitch-Hiker's Guide to the Galaxy.",
+      "url": "https://www.uhs-hints.com/uhsweb/hhgg",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hhgg.zip"
+    },
+    {
+      "title": "Hollywood Hijinx",
+      "url": "https://www.uhs-hints.com/uhsweb/hollyw",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hollyw.zip"
+    },
+    {
+      "title": "Hotel Dusk: Room 215",
+      "url": "https://www.uhs-hints.com/uhsweb/hoteldusk",
+      "author": "Dan Fabulich",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hoteldusk.zip"
+    },
+    {
+      "title": "Icewind Dale",
+      "url": "https://www.uhs-hints.com/uhsweb/iwdale",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=iwdale.zip"
+    },
+    {
+      "title": "Icewind Dale II",
+      "url": "https://www.uhs-hints.com/uhsweb/iwdale2",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=iwdale2.zip"
+    },
+    {
+      "title": "Ico",
+      "url": "https://www.uhs-hints.com/uhsweb/ico",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ico.zip"
+    },
+    {
+      "title": "Inca",
+      "url": "https://www.uhs-hints.com/uhsweb/inca",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=inca.zip"
+    },
+    {
+      "title": "Inca II: Wiracocha",
+      "url": "https://www.uhs-hints.com/uhsweb/inca2",
+      "author": "Francesco Poli",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=inca2.zip"
+    },
+    {
+      "title": "Indiana Jones and the Fate of Atlantis",
+      "url": "https://www.uhs-hints.com/uhsweb/indy4",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=indy4.zip"
+    },
+    {
+      "title": "Indiana Jones and the Last Crusade",
+      "url": "https://www.uhs-hints.com/uhsweb/indy3",
+      "author": "Jason Strautman/Alex Burrell (updated 01-Mar-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=indy3.zip"
+    },
+    {
+      "title": "Infidel",
+      "url": "https://www.uhs-hints.com/uhsweb/infidel",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=infidel.zip"
+    },
+    {
+      "title": "Inherent Evil: The Haunted Hotel",
+      "url": "https://www.uhs-hints.com/uhsweb/inherent",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=inherent.zip"
+    },
+    {
+      "title": "Inherit The Earth",
+      "url": "https://www.uhs-hints.com/uhsweb/ite",
+      "author": "Eric Ray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ite.zip"
+    },
+    {
+      "title": "Inspired by Jules Verne... Voyage (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/voyage",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=voyage.zip"
+    },
+    {
+      "title": "Jack Keane",
+      "url": "https://www.uhs-hints.com/uhsweb/jackkeane",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jackkeane.zip"
+    },
+    {
+      "title": "Jack the Ripper",
+      "url": "https://www.uhs-hints.com/uhsweb/jtr",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jtr.zip"
+    },
+    {
+      "title": "Jade Empire",
+      "url": "https://www.uhs-hints.com/uhsweb/jadeempire",
+      "author": "Stanley Dunigan (updated 30-Jan-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jadeempire.zip"
+    },
+    {
+      "title": "Jazz & Faust",
+      "url": "https://www.uhs-hints.com/uhsweb/jazzfaus",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jazzfaus.zip"
+    },
+    {
+      "title": "Jessica Plunkenstein and the Dusseldorf Conspiracy",
+      "url": "https://www.uhs-hints.com/uhsweb/dusseldorf",
+      "author": "Greg Edwards",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dusseldorf.zip"
+    },
+    {
+      "title": "The Jewels of the Oracle",
+      "url": "https://www.uhs-hints.com/uhsweb/joto",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=joto.zip"
+    },
+    {
+      "title": "Jewels of the Oracle II -- Gems of Darkness",
+      "url": "https://www.uhs-hints.com/uhsweb/joto2",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=joto2.zip"
+    },
+    {
+      "title": "Journey to the Center of the Earth",
+      "url": "https://www.uhs-hints.com/uhsweb/jttcote",
+      "author": "Jeanne W.  Muse (updated 22-Nov-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jttcote.zip"
+    },
+    {
+      "title": "Journey: The Quest Begins",
+      "url": "https://www.uhs-hints.com/uhsweb/journey",
+      "author": "Matthew Murray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=journey.zip"
+    },
+    {
+      "title": "The Journeyman Project",
+      "url": "https://www.uhs-hints.com/uhsweb/jmp",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jmp.zip"
+    },
+    {
+      "title": "The Journeyman Project 3: Legacy of Time",
+      "url": "https://www.uhs-hints.com/uhsweb/jmp3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=jmp3.zip"
+    },
+    {
+      "title": "Karma: Curse of the 12 Caves",
+      "url": "https://www.uhs-hints.com/uhsweb/karma",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=karma.zip"
+    },
+    {
+      "title": "Keepsake",
+      "url": "https://www.uhs-hints.com/uhsweb/keepsake",
+      "author": "Christine Nicodem",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=keepsake.zip"
+    },
+    {
+      "title": "King's Quest I",
+      "url": "https://www.uhs-hints.com/uhsweb/kq1",
+      "author": "Greg Edwards (updated 20-Sep-99)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq1.zip"
+    },
+    {
+      "title": "King's Quest II",
+      "url": "https://www.uhs-hints.com/uhsweb/kq2",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq2.zip"
+    },
+    {
+      "title": "King's Quest III",
+      "url": "https://www.uhs-hints.com/uhsweb/kq3",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq3.zip"
+    },
+    {
+      "title": "King's Quest IV",
+      "url": "https://www.uhs-hints.com/uhsweb/kq4",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq4.zip"
+    },
+    {
+      "title": "King's Quest V",
+      "url": "https://www.uhs-hints.com/uhsweb/kq5",
+      "author": "Robert Norton and Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq5.zip"
+    },
+    {
+      "title": "King's Quest VI",
+      "url": "https://www.uhs-hints.com/uhsweb/kq6",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq6.zip"
+    },
+    {
+      "title": "King's Quest VII",
+      "url": "https://www.uhs-hints.com/uhsweb/kq7",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq7.zip"
+    },
+    {
+      "title": "King's Quest: Mask of Eternity",
+      "url": "https://www.uhs-hints.com/uhsweb/kq8",
+      "author": "Daniel Larsen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kq8.zip"
+    },
+    {
+      "title": "Kingdom O' Magic",
+      "url": "https://www.uhs-hints.com/uhsweb/kom",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=kom.zip"
+    },
+    {
+      "title": "Knight's Chase: Timegate",
+      "url": "https://www.uhs-hints.com/uhsweb/timegate",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=timegate.zip"
+    },
+    {
+      "title": "Lands of Lore: Guardians of Destiny",
+      "url": "https://www.uhs-hints.com/uhsweb/lol2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lol2.zip"
+    },
+    {
+      "title": "Lands of Lore: The Throne of Chaos",
+      "url": "https://www.uhs-hints.com/uhsweb/lol",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lol.zip"
+    },
+    {
+      "title": "The Last Express",
+      "url": "https://www.uhs-hints.com/uhsweb/express",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=express.zip"
+    },
+    {
+      "title": "LATEX: The Game",
+      "url": "https://www.uhs-hints.com/uhsweb/latex",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=latex.zip"
+    },
+    {
+      "title": "Law & Order II: Double or Nothing",
+      "url": "https://www.uhs-hints.com/uhsweb/lo2don",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lo2don.zip"
+    },
+    {
+      "title": "Law & Order 3: Justice is Served",
+      "url": "https://www.uhs-hints.com/uhsweb/lo3",
+      "author": "Lynn Hendricks (AKA Wordmama) (updated 14-May-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lo3.zip"
+    },
+    {
+      "title": "Law & Order: Dead on the Money",
+      "url": "https://www.uhs-hints.com/uhsweb/lodotm",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lodotm.zip"
+    },
+    {
+      "title": "Leather Goddesses of Phobos",
+      "url": "https://www.uhs-hints.com/uhsweb/lgop",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lgop.zip"
+    },
+    {
+      "title": "Leather Goddesses of Phobos 2",
+      "url": "https://www.uhs-hints.com/uhsweb/lgop2",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lgop2.zip"
+    },
+    {
+      "title": "The Legend of Kyrandia Book 3: Malcolm's Revenge",
+      "url": "https://www.uhs-hints.com/uhsweb/malcolm",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=malcolm.zip"
+    },
+    {
+      "title": "The Legend of Lotus Spring",
+      "url": "https://www.uhs-hints.com/uhsweb/lotusspr",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lotusspr.zip"
+    },
+    {
+      "title": "The Legend of the Prophet and the Assassin",
+      "url": "https://www.uhs-hints.com/uhsweb/lopa",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lopa.zip"
+    },
+    {
+      "title": "The Legend of Zelda: Phantom Hourglass",
+      "url": "https://www.uhs-hints.com/uhsweb/zelda-phantom",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=zelda-phantom.zip"
+    },
+    {
+      "title": "Lego Indiana Jones",
+      "url": "https://www.uhs-hints.com/uhsweb/lego-indiana",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lego-indiana.zip"
+    },
+    {
+      "title": "Lego Star Wars",
+      "url": "https://www.uhs-hints.com/uhsweb/legosw",
+      "author": "Lynn Hendricks (updated 26-Feb-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=legosw.zip"
+    },
+    {
+      "title": "LEGO Star Wars II: The Original Trilogy",
+      "url": "https://www.uhs-hints.com/uhsweb/legosw2",
+      "author": "Jason Strautman (updated 15-May-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=legosw2.zip"
+    },
+    {
+      "title": "Leisure Suit Larry III",
+      "url": "https://www.uhs-hints.com/uhsweb/lsl3",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lsl3.zip"
+    },
+    {
+      "title": "Leisure Suit Larry 7, Love for Sail",
+      "url": "https://www.uhs-hints.com/uhsweb/lsl7",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lsl7.zip"
+    },
+    {
+      "title": "Leisure Suit Larry: Magna Cum Laude",
+      "url": "https://www.uhs-hints.com/uhsweb/lsl8",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lsl8.zip"
+    },
+    {
+      "title": "Lifestream",
+      "url": "https://www.uhs-hints.com/uhsweb/lifestream",
+      "author": "Jeanne W. Muse (updated 24-Jan-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lifestream.zip"
+    },
+    {
+      "title": "Lighthouse",
+      "url": "https://www.uhs-hints.com/uhsweb/lhouse",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lhouse.zip"
+    },
+    {
+      "title": "Little Big Adventure 2 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/twinsen",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=twinsen.zip"
+    },
+    {
+      "title": "The Longest Journey",
+      "url": "https://www.uhs-hints.com/uhsweb/tlj",
+      "author": "Jason Strautman and Mikal Madsen (updated 05-Jan-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tlj.zip"
+    },
+    {
+      "title": "Loom",
+      "url": "https://www.uhs-hints.com/uhsweb/loom",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=loom.zip"
+    },
+    {
+      "title": "The Lost Crown: A Ghost-Hunting Adventure",
+      "url": "https://www.uhs-hints.com/uhsweb/lostcrown",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lostcrown.zip"
+    },
+    {
+      "title": "Lost Eden",
+      "url": "https://www.uhs-hints.com/uhsweb/losteden",
+      "author": "Stijn Colen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=losteden.zip"
+    },
+    {
+      "title": "The Lost Files of Sherlock Holmes",
+      "url": "https://www.uhs-hints.com/uhsweb/holmes",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=holmes.zip"
+    },
+    {
+      "title": "Lost Files of Sherlock Holmes: Case of the Rose Tattoo",
+      "url": "https://www.uhs-hints.com/uhsweb/rosetat",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rosetat.zip"
+    },
+    {
+      "title": "The Lost Mind Of Dr. Brain",
+      "url": "https://www.uhs-hints.com/uhsweb/drbrain3",
+      "author": "James King",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=drbrain3.zip"
+    },
+    {
+      "title": "The Lurking Horror",
+      "url": "https://www.uhs-hints.com/uhsweb/lurking",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=lurking.zip"
+    },
+    {
+      "title": "Machinarium",
+      "url": "https://www.uhs-hints.com/uhsweb/machinarium",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=machinarium.zip"
+    },
+    {
+      "title": "Magic Carpet 2",
+      "url": "https://www.uhs-hints.com/uhsweb/mcarpet2",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mcarpet2.zip"
+    },
+    {
+      "title": "Manhunter: New York",
+      "url": "https://www.uhs-hints.com/uhsweb/mhny",
+      "author": "Stijn Colen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mhny.zip"
+    },
+    {
+      "title": "Maniac Mansion",
+      "url": "https://www.uhs-hints.com/uhsweb/maniac",
+      "author": "Kevin Carnes",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=maniac.zip"
+    },
+    {
+      "title": "The Martian Chronicles",
+      "url": "https://www.uhs-hints.com/uhsweb/mchron",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mchron.zip"
+    },
+    {
+      "title": "Martian Dreams",
+      "url": "https://www.uhs-hints.com/uhsweb/mars",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mars.zip"
+    },
+    {
+      "title": "Mass Effect",
+      "url": "https://www.uhs-hints.com/uhsweb/masseffect",
+      "author": "Stanley Dunigan (updated 05-Oct-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=masseffect.zip"
+    },
+    {
+      "title": "Mass Effect 2",
+      "url": "https://www.uhs-hints.com/uhsweb/masseffect2",
+      "author": "Stanley Dunigan (updated 23-Apr-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=masseffect2.zip"
+    },
+    {
+      "title": "Mass Effect 3",
+      "url": "https://www.uhs-hints.com/uhsweb/masseffect3",
+      "author": "Stanley Dunigan (updated 17-Jun-12)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=masseffect3.zip"
+    },
+    {
+      "title": "Meaning of Life",
+      "url": "https://www.uhs-hints.com/uhsweb/mol",
+      "author": "Betty Pietro",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mol.zip"
+    },
+    {
+      "title": "The Messenger",
+      "url": "https://www.uhs-hints.com/uhsweb/messengr",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 14-Jan-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=messengr.zip"
+    },
+    {
+      "title": "Metal Gear Solid",
+      "url": "https://www.uhs-hints.com/uhsweb/mgs",
+      "author": "James Kemsley",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mgs.zip"
+    },
+    {
+      "title": "Midnight Nowhere",
+      "url": "https://www.uhs-hints.com/uhsweb/midnow",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=midnow.zip"
+    },
+    {
+      "title": "Might and Magic VI",
+      "url": "https://www.uhs-hints.com/uhsweb/mm6",
+      "author": "Jason Strautman (updated 21-May-99)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mm6.zip"
+    },
+    {
+      "title": "Might and Magic VII: For Blood and Honor",
+      "url": "https://www.uhs-hints.com/uhsweb/mm7",
+      "author": "Jason Strautman (updated 03-Jan-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mm7.zip"
+    },
+    {
+      "title": "Might and Magic VIII: Day of the Destroyer",
+      "url": "https://www.uhs-hints.com/uhsweb/mm8",
+      "author": "Stanley Dunigan (updated 08-Sep-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mm8.zip"
+    },
+    {
+      "title": "Might and Magic IX",
+      "url": "https://www.uhs-hints.com/uhsweb/mm9",
+      "author": "Stanley Dunigan (updated 05-Oct-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mm9.zip"
+    },
+    {
+      "title": "A Mind Forever Voyaging",
+      "url": "https://www.uhs-hints.com/uhsweb/amfv",
+      "author": "Matthew Murray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=amfv.zip"
+    },
+    {
+      "title": "Mission Critical",
+      "url": "https://www.uhs-hints.com/uhsweb/mission",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mission.zip"
+    },
+    {
+      "title": "The Moment of Silence",
+      "url": "https://www.uhs-hints.com/uhsweb/tmos",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tmos.zip"
+    },
+    {
+      "title": "Monkey Island (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/monkey",
+      "author": "Greg Edwards (updated 01-Feb-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=monkey.zip"
+    },
+    {
+      "title": "Monkey Island 2 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/monkey2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=monkey2.zip"
+    },
+    {
+      "title": "Moonmist",
+      "url": "https://www.uhs-hints.com/uhsweb/moonmist",
+      "author": "Andy Poore",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=moonmist.zip"
+    },
+    {
+      "title": "Morpheus",
+      "url": "https://www.uhs-hints.com/uhsweb/morpheus",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=morpheus.zip"
+    },
+    {
+      "title": "Mummy: Tomb of the Pharaoh",
+      "url": "https://www.uhs-hints.com/uhsweb/mummy",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mummy.zip"
+    },
+    {
+      "title": "Myst",
+      "url": "https://www.uhs-hints.com/uhsweb/myst",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=myst.zip"
+    },
+    {
+      "title": "Myst III: Exile",
+      "url": "https://www.uhs-hints.com/uhsweb/myst3",
+      "author": "Jason Strautman (updated 05-Jan-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=myst3.zip"
+    },
+    {
+      "title": "Myst IV: Revelation",
+      "url": "https://www.uhs-hints.com/uhsweb/myst4",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr. (updated 25-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=myst4.zip"
+    },
+    {
+      "title": "Myst V: End of Ages",
+      "url": "https://www.uhs-hints.com/uhsweb/myst5",
+      "author": "Jason Strautman (updated 07-Mar-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=myst5.zip"
+    },
+    {
+      "title": "Mysterious Journey (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/schizm",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 07-Jan-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=schizm.zip"
+    },
+    {
+      "title": "Mysterious Journey II",
+      "url": "https://www.uhs-hints.com/uhsweb/mj2",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mj2.zip"
+    },
+    {
+      "title": "Mystery Case Files: Dire Grove",
+      "url": "https://www.uhs-hints.com/uhsweb/diregrove",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=diregrove.zip"
+    },
+    {
+      "title": "Mystery of the Druids",
+      "url": "https://www.uhs-hints.com/uhsweb/motd",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=motd.zip"
+    },
+    {
+      "title": "The Mystery of the Mummy",
+      "url": "https://www.uhs-hints.com/uhsweb/mystmumm",
+      "author": "Christine Zarubin & Frank D. Nicodem, Jr. (updated 08-Sep-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mystmumm.zip"
+    },
+    {
+      "title": "The Mystery of the Nautilus",
+      "url": "https://www.uhs-hints.com/uhsweb/nautilus",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 27-Dec-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nautilus.zip"
+    },
+    {
+      "title": "Nancy Drew 11 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew11",
+      "author": "Lynn Hendricks (AKA Wordmama) (updated 20-Jul-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew11.zip"
+    },
+    {
+      "title": "Nancy Drew 16 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew16",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew16.zip"
+    },
+    {
+      "title": "Nancy Drew 17: Legend of the Crystal Skull",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew17",
+      "author": "Lynn S. Hendricks (updated 25-Dec-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew17.zip"
+    },
+    {
+      "title": "Nancy Drew 19: The Haunting of Castle Malloy",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew19",
+      "author": "Lynn S. Hendricks (updated 23-Nov-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew19.zip"
+    },
+    {
+      "title": "Nancy Drew 1: Secrets Can Kill! (Remastered)",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew1-remastered",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew1-remastered.zip"
+    },
+    {
+      "title": "Nancy Drew 20: Ransom of the Seven Ships",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew20",
+      "author": "Lynn Hendricks and Shannon Hart",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew20.zip"
+    },
+    {
+      "title": "Nancy Drew 21: Warnings at Waverly Academy",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew21",
+      "author": "Lynn S. Hendricks (updated 11-Feb-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew21.zip"
+    },
+    {
+      "title": "Nancy Drew 22: Trail of the Twister",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew22",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew22.zip"
+    },
+    {
+      "title": "Nancy Drew 23: Shadow at the Water's Edge",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew23",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew23.zip"
+    },
+    {
+      "title": "Nancy Drew 24: The Captive Curse",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew24",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew24.zip"
+    },
+    {
+      "title": "Nancy Drew 25: Alibi in Ashes",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew25",
+      "author": "Lynn S. Hendricks (updated 11-Dec-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew25.zip"
+    },
+    {
+      "title": "Nancy Drew 26: Tomb of the Lost Queen",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew26",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew26.zip"
+    },
+    {
+      "title": "Nancy Drew 27: The Deadly Device",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew27",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew27.zip"
+    },
+    {
+      "title": "Nancy Drew 28: Ghost of Thornton Hall",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew28",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew28.zip"
+    },
+    {
+      "title": "Nancy Drew 29: The Silent Spy",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew29",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew29.zip"
+    },
+    {
+      "title": "Nancy Drew 30: The Shattered Medallion",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew30",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew30.zip"
+    },
+    {
+      "title": "Nancy Drew 31: Labyrinth of Lies",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew31",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew31.zip"
+    },
+    {
+      "title": "Nancy Drew 32: Sea of Darkness",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew32",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew32.zip"
+    },
+    {
+      "title": "Nancy Drew and the Secret of Shadow Ranch",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew10",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew10.zip"
+    },
+    {
+      "title": "Nancy Drew: Danger By Design",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew14",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew14.zip"
+    },
+    {
+      "title": "Nancy Drew: Danger on Deception Island",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew9",
+      "author": "Lynn Hendricks (updated 25-Jul-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew9.zip"
+    },
+    {
+      "title": "Nancy Drew: Ghost Dogs of Moon Lake",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew7",
+      "author": "Patrick R. Hart (updated 24-Mar-13)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew7.zip"
+    },
+    {
+      "title": "Nancy Drew: Last Train to Blue Moon Canyon",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew13",
+      "author": "Lynn Hendricks (AKA Wordmama) (updated 10-Jan-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew13.zip"
+    },
+    {
+      "title": "Nancy Drew: Message in a Haunted Mansion",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew3",
+      "author": "Jeanne Muse (updated 27-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew3.zip"
+    },
+    {
+      "title": "Nancy Drew: Secret of the Old Clock",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew12",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew12.zip"
+    },
+    {
+      "title": "Nancy Drew: Secret of the Scarlet Hand",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew6",
+      "author": "Jeanne W. Muse (updated 14-Nov-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew6.zip"
+    },
+    {
+      "title": "Nancy Drew: Secrets Can Kill",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew1",
+      "author": "Jeanne W. Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew1.zip"
+    },
+    {
+      "title": "Nancy Drew: Stay Tuned for Danger",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew2",
+      "author": "Jeanne W. Muse (updated 23-Aug-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew2.zip"
+    },
+    {
+      "title": "Nancy Drew: The Creature of Kapu Cave",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew15",
+      "author": "Lynn S. Hendricks (updated 17-Dec-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew15.zip"
+    },
+    {
+      "title": "Nancy Drew: The Final Scene",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew5",
+      "author": "Jeanne W. Muse (updated 20-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew5.zip"
+    },
+    {
+      "title": "Nancy Drew: The Haunted Carousel",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew8",
+      "author": "Patrick R. Hart (updated 18-Nov-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew8.zip"
+    },
+    {
+      "title": "Nancy Drew: The Phantom of Venice",
+      "url": "https://www.uhs-hints.com/uhsweb/nancydrew18",
+      "author": "Lynn S. Hendricks (updated 23-Nov-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nancydrew18.zip"
+    },
+    {
+      "title": "Nancy Drew: Treasure in a Royal Tower",
+      "url": "https://www.uhs-hints.com/uhsweb/ndrew4",
+      "author": "Jeanne W. Muse (updated 02-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ndrew4.zip"
+    },
+    {
+      "title": "Necronomicon: The Dawning of Darkness",
+      "url": "https://www.uhs-hints.com/uhsweb/necronom",
+      "author": "Jeanne Muse (updated 20-Jan-02)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=necronom.zip"
+    },
+    {
+      "title": "The Neverhood",
+      "url": "https://www.uhs-hints.com/uhsweb/neverhd",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=neverhd.zip"
+    },
+    {
+      "title": "Neverwinter Nights",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn",
+      "author": "Stanley Dunigan (updated 03-Jun-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn.zip"
+    },
+    {
+      "title": "Neverwinter Nights 2",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn2",
+      "author": "Stanley Dunigan (updated 05-Jun-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn2.zip"
+    },
+    {
+      "title": "Neverwinter Nights 2: Mask of the Betrayer",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn2-mask",
+      "author": "Stanley Dunigan (updated 28-Feb-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn2-mask.zip"
+    },
+    {
+      "title": "Neverwinter Nights: Hordes of the Underdark",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn-hou",
+      "author": "Stanley E. Dunigan (updated 03-Jun-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn-hou.zip"
+    },
+    {
+      "title": "Neverwinter Nights: Kingmaker",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn-king",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn-king.zip"
+    },
+    {
+      "title": "Neverwinter Nights: ShadowGuard",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn-shad",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn-shad.zip"
+    },
+    {
+      "title": "Neverwinter Nights: Shadows of Undrentide",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn-sou",
+      "author": "Stanley E. Dunigan (updated 03-Jun-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn-sou.zip"
+    },
+    {
+      "title": "Neverwinter Nights: Witch's Wake",
+      "url": "https://www.uhs-hints.com/uhsweb/nwn-ww",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nwn-ww.zip"
+    },
+    {
+      "title": "A New Beginning",
+      "url": "https://www.uhs-hints.com/uhsweb/newbeginning",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=newbeginning.zip"
+    },
+    {
+      "title": "NiBiRu",
+      "url": "https://www.uhs-hints.com/uhsweb/nibiru",
+      "author": "Christine Nicodem",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nibiru.zip"
+    },
+    {
+      "title": "Nightlong",
+      "url": "https://www.uhs-hints.com/uhsweb/nightlon",
+      "author": "Malcolm Schmidt",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nightlon.zip"
+    },
+    {
+      "title": "Nikopol: Secrets of the Immortals",
+      "url": "https://www.uhs-hints.com/uhsweb/nikopol",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nikopol.zip"
+    },
+    {
+      "title": "Nine: The Last Resort",
+      "url": "https://www.uhs-hints.com/uhsweb/nine",
+      "author": "Carol Poo",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nine.zip"
+    },
+    {
+      "title": "Noctropolis",
+      "url": "https://www.uhs-hints.com/uhsweb/noctrop",
+      "author": "Brion Graziano",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=noctrop.zip"
+    },
+    {
+      "title": "Nocturne",
+      "url": "https://www.uhs-hints.com/uhsweb/nocturne",
+      "author": "Alex Burrell (updated 12-Nov-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nocturne.zip"
+    },
+    {
+      "title": "Normality",
+      "url": "https://www.uhs-hints.com/uhsweb/normal",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=normal.zip"
+    },
+    {
+      "title": "Obsidian",
+      "url": "https://www.uhs-hints.com/uhsweb/obsidian",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=obsidian.zip"
+    },
+    {
+      "title": "Odyssey: The Search for Ulysses",
+      "url": "https://www.uhs-hints.com/uhsweb/odyssey",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=odyssey.zip"
+    },
+    {
+      "title": "The Omega Stone",
+      "url": "https://www.uhs-hints.com/uhsweb/tos",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tos.zip"
+    },
+    {
+      "title": "Omikron: The Nomad Soul",
+      "url": "https://www.uhs-hints.com/uhsweb/omikron",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=omikron.zip"
+    },
+    {
+      "title": "The Orange Box: Portal",
+      "url": "https://www.uhs-hints.com/uhsweb/portal",
+      "author": "Stanley Dunigan (updated 05-Mar-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=portal.zip"
+    },
+    {
+      "title": "Orion Burger",
+      "url": "https://www.uhs-hints.com/uhsweb/orionbur",
+      "author": "Domen Novak",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=orionbur.zip"
+    },
+    {
+      "title": "Out of this World",
+      "url": "https://www.uhs-hints.com/uhsweb/outworld",
+      "author": "Jeremy Penner",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=outworld.zip"
+    },
+    {
+      "title": "Outcast",
+      "url": "https://www.uhs-hints.com/uhsweb/outcast",
+      "author": "Alex Burrell",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=outcast.zip"
+    },
+    {
+      "title": "Overclocked: A History of Violence",
+      "url": "https://www.uhs-hints.com/uhsweb/overclocked",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=overclocked.zip"
+    },
+    {
+      "title": "The Pandora Directive",
+      "url": "https://www.uhs-hints.com/uhsweb/pandora",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pandora.zip"
+    },
+    {
+      "title": "Pandora's Box",
+      "url": "https://www.uhs-hints.com/uhsweb/pandbox",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pandbox.zip"
+    },
+    {
+      "title": "Paradise",
+      "url": "https://www.uhs-hints.com/uhsweb/paradise",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=paradise.zip"
+    },
+    {
+      "title": "Passage: Path of Betrayal",
+      "url": "https://www.uhs-hints.com/uhsweb/passage",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=passage.zip"
+    },
+    {
+      "title": "Pepper's Adventures in Time",
+      "url": "https://www.uhs-hints.com/uhsweb/pepper",
+      "author": "Lisa Hatch",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pepper.zip"
+    },
+    {
+      "title": "Phantasmagoria",
+      "url": "https://www.uhs-hints.com/uhsweb/phant",
+      "author": "Susan Niles",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=phant.zip"
+    },
+    {
+      "title": "Phantasmagoria: A Puzzle Of Flesh",
+      "url": "https://www.uhs-hints.com/uhsweb/phant2",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=phant2.zip"
+    },
+    {
+      "title": "Phoenix Wright 3: Trials and Tribulations",
+      "url": "https://www.uhs-hints.com/uhsweb/phoenix-wright3",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=phoenix-wright3.zip"
+    },
+    {
+      "title": "Phoenix Wright Ace Attorney: Justice For All",
+      "url": "https://www.uhs-hints.com/uhsweb/phoenix-wright2",
+      "author": "Dan Fabulich",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=phoenix-wright2.zip"
+    },
+    {
+      "title": "Phoenix Wright: Ace Attorney",
+      "url": "https://www.uhs-hints.com/uhsweb/phoenix-wright",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=phoenix-wright.zip"
+    },
+    {
+      "title": "Physicus",
+      "url": "https://www.uhs-hints.com/uhsweb/physicus",
+      "author": "Ginny Powell",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=physicus.zip"
+    },
+    {
+      "title": "Planescape: Torment",
+      "url": "https://www.uhs-hints.com/uhsweb/torment",
+      "author": "Gene Davison",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=torment.zip"
+    },
+    {
+      "title": "Planetfall",
+      "url": "https://www.uhs-hints.com/uhsweb/planet",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=planet.zip"
+    },
+    {
+      "title": "Pokemon Gold/Silver/Crystal",
+      "url": "https://www.uhs-hints.com/uhsweb/pokemong",
+      "author": "Michael Madsen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pokemong.zip"
+    },
+    {
+      "title": "Pokemon Red/Blue/Yellow",
+      "url": "https://www.uhs-hints.com/uhsweb/pokemonr",
+      "author": "Michael Madsen (updated 28-Sep-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pokemonr.zip"
+    },
+    {
+      "title": "Police Quest IV: Open Season",
+      "url": "https://www.uhs-hints.com/uhsweb/pq4",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pq4.zip"
+    },
+    {
+      "title": "Police Quest: In Search of the Death Angel",
+      "url": "https://www.uhs-hints.com/uhsweb/pq1",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=pq1.zip"
+    },
+    {
+      "title": "Police Quest: SWAT",
+      "url": "https://www.uhs-hints.com/uhsweb/swat",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=swat.zip"
+    },
+    {
+      "title": "Portal 2",
+      "url": "https://www.uhs-hints.com/uhsweb/portal2",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=portal2.zip"
+    },
+    {
+      "title": "Post Mortem",
+      "url": "https://www.uhs-hints.com/uhsweb/postmort",
+      "author": "Chris Garson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=postmort.zip"
+    },
+    {
+      "title": "Prince of Persia: Warrior Within",
+      "url": "https://www.uhs-hints.com/uhsweb/popww",
+      "author": "Tim Frazee",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=popww.zip"
+    },
+    {
+      "title": "Prisoner of Ice",
+      "url": "https://www.uhs-hints.com/uhsweb/poi",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=poi.zip"
+    },
+    {
+      "title": "The Prophecy",
+      "url": "https://www.uhs-hints.com/uhsweb/prophecy",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=prophecy.zip"
+    },
+    {
+      "title": "Puritas Cordis (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/secretfiles2",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=secretfiles2.zip"
+    },
+    {
+      "title": "Qin: Tomb of the Middle Kingdom",
+      "url": "https://www.uhs-hints.com/uhsweb/qin",
+      "author": "Robert Norton (updated 24-Mar-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=qin.zip"
+    },
+    {
+      "title": "Quake IV",
+      "url": "https://www.uhs-hints.com/uhsweb/quake4",
+      "author": "Stanley Dunigan (updated 13-Aug-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=quake4.zip"
+    },
+    {
+      "title": "Quest for Glory I",
+      "url": "https://www.uhs-hints.com/uhsweb/qfg1",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=qfg1.zip"
+    },
+    {
+      "title": "Quest for Glory IV: Shadows of Darkness",
+      "url": "https://www.uhs-hints.com/uhsweb/qfg4",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=qfg4.zip"
+    },
+    {
+      "title": "Quest for Glory 5: Dragon Fire",
+      "url": "https://www.uhs-hints.com/uhsweb/qfg5",
+      "author": "Jeanne Muse (updated 15-Mar-99)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=qfg5.zip"
+    },
+    {
+      "title": "The Quest for the Holy Grail",
+      "url": "https://www.uhs-hints.com/uhsweb/grail",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=grail.zip"
+    },
+    {
+      "title": "A Quiet Weekend in Capri",
+      "url": "https://www.uhs-hints.com/uhsweb/capri",
+      "author": "Sandy Walton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=capri.zip"
+    },
+    {
+      "title": "Rama",
+      "url": "https://www.uhs-hints.com/uhsweb/rama",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rama.zip"
+    },
+    {
+      "title": "REAH",
+      "url": "https://www.uhs-hints.com/uhsweb/reah",
+      "author": "Malcolm Schmidt",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=reah.zip"
+    },
+    {
+      "title": "Realms of Illusion (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/sentinel",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sentinel.zip"
+    },
+    {
+      "title": "Realms Of The Haunting",
+      "url": "https://www.uhs-hints.com/uhsweb/roth",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=roth.zip"
+    },
+    {
+      "title": "Redguard",
+      "url": "https://www.uhs-hints.com/uhsweb/redguard",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=redguard.zip"
+    },
+    {
+      "title": "RedJack: Revenge of the Brethren",
+      "url": "https://www.uhs-hints.com/uhsweb/redjack",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=redjack.zip"
+    },
+    {
+      "title": "Rent-A-Hero",
+      "url": "https://www.uhs-hints.com/uhsweb/renthero",
+      "author": "Robert Suess",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=renthero.zip"
+    },
+    {
+      "title": "Return to Mysterious Island",
+      "url": "https://www.uhs-hints.com/uhsweb/rtmi",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rtmi.zip"
+    },
+    {
+      "title": "Return To Mysterious Island 2: Mina's Fate",
+      "url": "https://www.uhs-hints.com/uhsweb/rtmi2",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rtmi2.zip"
+    },
+    {
+      "title": "Rex Nebular and the Cosmic Gender Bender",
+      "url": "https://www.uhs-hints.com/uhsweb/rexneb",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rexneb.zip"
+    },
+    {
+      "title": "RHEM",
+      "url": "https://www.uhs-hints.com/uhsweb/rhem",
+      "author": "Stanley Dunigan (updated 14-May-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rhem.zip"
+    },
+    {
+      "title": "Rhem 2",
+      "url": "https://www.uhs-hints.com/uhsweb/rhem2",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rhem2.zip"
+    },
+    {
+      "title": "Rhem 3",
+      "url": "https://www.uhs-hints.com/uhsweb/rhem3",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rhem3.zip"
+    },
+    {
+      "title": "Rhem 4",
+      "url": "https://www.uhs-hints.com/uhsweb/rhem4",
+      "author": "Martin Dietz",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rhem4.zip"
+    },
+    {
+      "title": "Rhiannon: Curse Of The Four Branches",
+      "url": "https://www.uhs-hints.com/uhsweb/rhiannon",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rhiannon.zip"
+    },
+    {
+      "title": "Riddle of the Sphinx",
+      "url": "https://www.uhs-hints.com/uhsweb/rots",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarubin (updated 07-Jul-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rots.zip"
+    },
+    {
+      "title": "Ring",
+      "url": "https://www.uhs-hints.com/uhsweb/ring",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ring.zip"
+    },
+    {
+      "title": "Ripley's Believe It or Not: The Riddle of Master Lu",
+      "url": "https://www.uhs-hints.com/uhsweb/masterlu",
+      "author": "Lisa Reimschiissel",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=masterlu.zip"
+    },
+    {
+      "title": "Ripper",
+      "url": "https://www.uhs-hints.com/uhsweb/ripper",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ripper.zip"
+    },
+    {
+      "title": "Rise of the Dragon",
+      "url": "https://www.uhs-hints.com/uhsweb/dragon",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=dragon.zip"
+    },
+    {
+      "title": "Rise of the Triad: Dark War",
+      "url": "https://www.uhs-hints.com/uhsweb/rott",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rott.zip"
+    },
+    {
+      "title": "Riven: The Sequel to Myst",
+      "url": "https://www.uhs-hints.com/uhsweb/riven",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=riven.zip"
+    },
+    {
+      "title": "Road to India",
+      "url": "https://www.uhs-hints.com/uhsweb/rtindia",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=rtindia.zip"
+    },
+    {
+      "title": "Runaway: A Road Adventure",
+      "url": "https://www.uhs-hints.com/uhsweb/runaway",
+      "author": "Chris Garson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=runaway.zip"
+    },
+    {
+      "title": "Sabrina the Teenage Witch: Spellbound",
+      "url": "https://www.uhs-hints.com/uhsweb/sabrina",
+      "author": "Saitaina Moricia",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sabrina.zip"
+    },
+    {
+      "title": "The Sacred Amulet",
+      "url": "https://www.uhs-hints.com/uhsweb/tsa",
+      "author": "Frank D. Nicodem, Jr. & Christine Zarbuin",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tsa.zip"
+    },
+    {
+      "title": "Safecracker",
+      "url": "https://www.uhs-hints.com/uhsweb/safecrkr",
+      "author": "Christine Zarubin",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=safecrkr.zip"
+    },
+    {
+      "title": "Safecracker: The Ultimate Puzzle Adventure (2006)",
+      "url": "https://www.uhs-hints.com/uhsweb/safecracker-2006",
+      "author": "Lynn S. Hendricks (updated 15-Oct-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=safecracker-2006.zip"
+    },
+    {
+      "title": "Salammbo",
+      "url": "https://www.uhs-hints.com/uhsweb/salammbo",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=salammbo.zip"
+    },
+    {
+      "title": "Sam & Max: Season 1",
+      "url": "https://www.uhs-hints.com/uhsweb/samnmax1",
+      "author": "Lynn S. Hendricks (updated 04-Sep-07)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=samnmax1.zip"
+    },
+    {
+      "title": "Sam & Max: Season 2",
+      "url": "https://www.uhs-hints.com/uhsweb/samnmax2",
+      "author": "Lynn S. Hendricks (updated 05-May-08)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=samnmax2.zip"
+    },
+    {
+      "title": "Sam & Max: Season 3 (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/samnmax3",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=samnmax3.zip"
+    },
+    {
+      "title": "Sanitarium",
+      "url": "https://www.uhs-hints.com/uhsweb/starium",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=starium.zip"
+    },
+    {
+      "title": "Savage Empire",
+      "url": "https://www.uhs-hints.com/uhsweb/savage",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=savage.zip"
+    },
+    {
+      "title": "Scratches",
+      "url": "https://www.uhs-hints.com/uhsweb/scratches",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr. (updated 22-Jun-06)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=scratches.zip"
+    },
+    {
+      "title": "The Secret Files: Tunguska",
+      "url": "https://www.uhs-hints.com/uhsweb/tunguska",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tunguska.zip"
+    },
+    {
+      "title": "The Secrets of Alamut",
+      "url": "https://www.uhs-hints.com/uhsweb/alamut",
+      "author": "Jeanne W. Muse (updated 08-Aug-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=alamut.zip"
+    },
+    {
+      "title": "The Secrets of Atlantis",
+      "url": "https://www.uhs-hints.com/uhsweb/satlantis",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=satlantis.zip"
+    },
+    {
+      "title": "Shadow of the Colossus",
+      "url": "https://www.uhs-hints.com/uhsweb/sotc",
+      "author": "Dan Fabulich",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sotc.zip"
+    },
+    {
+      "title": "Shadowgate",
+      "url": "https://www.uhs-hints.com/uhsweb/shadowgt",
+      "author": "William Cochran",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shadowgt.zip"
+    },
+    {
+      "title": "Sherlock Holmes Consulting Detective, Volume I",
+      "url": "https://www.uhs-hints.com/uhsweb/shcd1",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shcd1.zip"
+    },
+    {
+      "title": "Sherlock Holmes Consulting Detective, Volume II",
+      "url": "https://www.uhs-hints.com/uhsweb/shcd2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shcd2.zip"
+    },
+    {
+      "title": "Sherlock Holmes Consulting Detective, Volume III",
+      "url": "https://www.uhs-hints.com/uhsweb/shcd3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shcd3.zip"
+    },
+    {
+      "title": "Sherlock Holmes versus Arsene Lupin",
+      "url": "https://www.uhs-hints.com/uhsweb/sherlock-arsene",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sherlock-arsene.zip"
+    },
+    {
+      "title": "Sherlock Holmes vs. Jack the Ripper",
+      "url": "https://www.uhs-hints.com/uhsweb/holmes-ripper",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=holmes-ripper.zip"
+    },
+    {
+      "title": "Sherlock Holmes: The Awakened",
+      "url": "https://www.uhs-hints.com/uhsweb/awakened",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=awakened.zip"
+    },
+    {
+      "title": "Sherlock Holmes: The Case of the Silver Earring (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/earring",
+      "author": "Jeanne Muse (updated 20-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=earring.zip"
+    },
+    {
+      "title": "Shivers",
+      "url": "https://www.uhs-hints.com/uhsweb/shivers",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shivers.zip"
+    },
+    {
+      "title": "Shivers: Harvest of Souls",
+      "url": "https://www.uhs-hints.com/uhsweb/shivers2",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shivers2.zip"
+    },
+    {
+      "title": "Silent Hill 2",
+      "url": "https://www.uhs-hints.com/uhsweb/sh2",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sh2.zip"
+    },
+    {
+      "title": "Silent Hill 3",
+      "url": "https://www.uhs-hints.com/uhsweb/shill3",
+      "author": "Tim Frazee (updated 27-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=shill3.zip"
+    },
+    {
+      "title": "Silver",
+      "url": "https://www.uhs-hints.com/uhsweb/silver",
+      "author": "Johannes van As",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=silver.zip"
+    },
+    {
+      "title": "Simon the Sorcerer",
+      "url": "https://www.uhs-hints.com/uhsweb/simon",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=simon.zip"
+    },
+    {
+      "title": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+      "url": "https://www.uhs-hints.com/uhsweb/simon2",
+      "author": "Petr Simon",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=simon2.zip"
+    },
+    {
+      "title": "Simon the Sorcerer 3D",
+      "url": "https://www.uhs-hints.com/uhsweb/simon3d",
+      "author": "Christine Zarubin (with Frank D. Nicodem, Jr.)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=simon3d.zip"
+    },
+    {
+      "title": "The Simpsons: Virtual Springfield (alt. title)",
+      "url": "https://www.uhs-hints.com/uhsweb/vspring",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=vspring.zip"
+    },
+    {
+      "title": "Singularity",
+      "url": "https://www.uhs-hints.com/uhsweb/singularity",
+      "author": "Stanley Dunigan (updated 21-Oct-10)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=singularity.zip"
+    },
+    {
+      "title": "Sinking Island",
+      "url": "https://www.uhs-hints.com/uhsweb/sinking-island",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sinking-island.zip"
+    },
+    {
+      "title": "So Far: An Interactive Catharsis",
+      "url": "https://www.uhs-hints.com/uhsweb/sofar",
+      "author": "Lucian Smith",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sofar.zip"
+    },
+    {
+      "title": "Sorcerer",
+      "url": "https://www.uhs-hints.com/uhsweb/sorcerer",
+      "author": "Walter Schweikert",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sorcerer.zip"
+    },
+    {
+      "title": "The Space Bar",
+      "url": "https://www.uhs-hints.com/uhsweb/spacebar",
+      "author": "Matthew Murray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=spacebar.zip"
+    },
+    {
+      "title": "Space Quest I",
+      "url": "https://www.uhs-hints.com/uhsweb/sq1",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq1.zip"
+    },
+    {
+      "title": "Space Quest II",
+      "url": "https://www.uhs-hints.com/uhsweb/sq2",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq2.zip"
+    },
+    {
+      "title": "Space Quest III",
+      "url": "https://www.uhs-hints.com/uhsweb/sq3",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq3.zip"
+    },
+    {
+      "title": "Space Quest IV",
+      "url": "https://www.uhs-hints.com/uhsweb/sq4",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq4.zip"
+    },
+    {
+      "title": "Space Quest V: The Next Mutation",
+      "url": "https://www.uhs-hints.com/uhsweb/sq5",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq5.zip"
+    },
+    {
+      "title": "Space Quest 6",
+      "url": "https://www.uhs-hints.com/uhsweb/sq6",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sq6.zip"
+    },
+    {
+      "title": "Space Quest: The Lost Chapter",
+      "url": "https://www.uhs-hints.com/uhsweb/sqtlc",
+      "author": "John Nickerson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sqtlc.zip"
+    },
+    {
+      "title": "Spellbreaker",
+      "url": "https://www.uhs-hints.com/uhsweb/spellbr",
+      "author": "Matthew Murray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=spellbr.zip"
+    },
+    {
+      "title": "Spellcasting 301",
+      "url": "https://www.uhs-hints.com/uhsweb/s301",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=s301.zip"
+    },
+    {
+      "title": "The Speris Legacy",
+      "url": "https://www.uhs-hints.com/uhsweb/speris",
+      "author": "\"Kyzer\"",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=speris.zip"
+    },
+    {
+      "title": "Splinter Cell: Chaos Theory",
+      "url": "https://www.uhs-hints.com/uhsweb/scct",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=scct.zip"
+    },
+    {
+      "title": "Spycraft: The Great Game",
+      "url": "https://www.uhs-hints.com/uhsweb/spycraft",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=spycraft.zip"
+    },
+    {
+      "title": "Star Control II",
+      "url": "https://www.uhs-hints.com/uhsweb/starcon2",
+      "author": "Chris Norris",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=starcon2.zip"
+    },
+    {
+      "title": "Star Control 3",
+      "url": "https://www.uhs-hints.com/uhsweb/starcon3",
+      "author": "Paul O'Keefe and Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=starcon3.zip"
+    },
+    {
+      "title": "Star Trek : Generations",
+      "url": "https://www.uhs-hints.com/uhsweb/stg",
+      "author": "Chris Key",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=stg.zip"
+    },
+    {
+      "title": "Star Trek: 25th Anniversary",
+      "url": "https://www.uhs-hints.com/uhsweb/st25",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=st25.zip"
+    },
+    {
+      "title": "Star Trek: A Final Unity",
+      "url": "https://www.uhs-hints.com/uhsweb/stafu",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=stafu.zip"
+    },
+    {
+      "title": "Star Trek: Borg",
+      "url": "https://www.uhs-hints.com/uhsweb/borg",
+      "author": "Scott Zarchy",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=borg.zip"
+    },
+    {
+      "title": "Star Trek: Deep Space Nine - Harbinger",
+      "url": "https://www.uhs-hints.com/uhsweb/ds9",
+      "author": "Stijn Colen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ds9.zip"
+    },
+    {
+      "title": "Star Trek: Hidden Evil",
+      "url": "https://www.uhs-hints.com/uhsweb/sthidden",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sthidden.zip"
+    },
+    {
+      "title": "Star Trek: Judgment Rites",
+      "url": "https://www.uhs-hints.com/uhsweb/stjr",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=stjr.zip"
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic",
+      "url": "https://www.uhs-hints.com/uhsweb/swkotor",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=swkotor.zip"
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic II: The Sith Lords",
+      "url": "https://www.uhs-hints.com/uhsweb/swkotor2",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=swkotor2.zip"
+    },
+    {
+      "title": "Starflight",
+      "url": "https://www.uhs-hints.com/uhsweb/starflyt",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=starflyt.zip"
+    },
+    {
+      "title": "Starship Titanic",
+      "url": "https://www.uhs-hints.com/uhsweb/stitanic",
+      "author": "Jason Strautman (updated 21-May-99)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=stitanic.zip"
+    },
+    {
+      "title": "Stationfall",
+      "url": "https://www.uhs-hints.com/uhsweb/station",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=station.zip"
+    },
+    {
+      "title": "Still Life",
+      "url": "https://www.uhs-hints.com/uhsweb/still-life",
+      "author": "Christine Nicodem & Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=still-life.zip"
+    },
+    {
+      "title": "Still Life 2",
+      "url": "https://www.uhs-hints.com/uhsweb/still-life2",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=still-life2.zip"
+    },
+    {
+      "title": "Stonekeep",
+      "url": "https://www.uhs-hints.com/uhsweb/sk",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sk.zip"
+    },
+    {
+      "title": "Stupid Invaders",
+      "url": "https://www.uhs-hints.com/uhsweb/stupid",
+      "author": "Clarence Simpson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=stupid.zip"
+    },
+    {
+      "title": "SubCulture",
+      "url": "https://www.uhs-hints.com/uhsweb/subcult",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=subcult.zip"
+    },
+    {
+      "title": "Super Mario 64",
+      "url": "https://www.uhs-hints.com/uhsweb/mario64",
+      "author": "Alan Danzis",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=mario64.zip"
+    },
+    {
+      "title": "Superhero League of Hoboken",
+      "url": "https://www.uhs-hints.com/uhsweb/slh",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=slh.zip"
+    },
+    {
+      "title": "Syberia",
+      "url": "https://www.uhs-hints.com/uhsweb/syberia",
+      "author": "Flora Myers and Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=syberia.zip"
+    },
+    {
+      "title": "Syberia II",
+      "url": "https://www.uhs-hints.com/uhsweb/syberia2",
+      "author": "Lynn Hendricks (updated 20-Nov-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=syberia2.zip"
+    },
+    {
+      "title": "Syndicate Wars",
+      "url": "https://www.uhs-hints.com/uhsweb/swars",
+      "author": "Marc Stynen",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=swars.zip"
+    },
+    {
+      "title": "System Shock",
+      "url": "https://www.uhs-hints.com/uhsweb/sshock",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sshock.zip"
+    },
+    {
+      "title": "System Shock 2",
+      "url": "https://www.uhs-hints.com/uhsweb/sshock2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sshock2.zip"
+    },
+    {
+      "title": "Tales of Monkey Island",
+      "url": "https://www.uhs-hints.com/uhsweb/tales-mi",
+      "author": "Lynn S. Hendricks (updated 31-Dec-09)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tales-mi.zip"
+    },
+    {
+      "title": "Tass Times in Tonetown",
+      "url": "https://www.uhs-hints.com/uhsweb/tasstime",
+      "author": "Nicolas Langlois",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tasstime.zip"
+    },
+    {
+      "title": "Team Fortress Classic",
+      "url": "https://www.uhs-hints.com/uhsweb/tfc",
+      "author": "Christopher Zacharias",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tfc.zip"
+    },
+    {
+      "title": "Temujin",
+      "url": "https://www.uhs-hints.com/uhsweb/temujin",
+      "author": "Lynn Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=temujin.zip"
+    },
+    {
+      "title": "Tesla Effect: A Tex Murphy Adventure",
+      "url": "https://www.uhs-hints.com/uhsweb/tesla-effect",
+      "author": "Lynn S. Hendricks",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tesla-effect.zip"
+    },
+    {
+      "title": "The Testament of Sherlock Holmes",
+      "url": "https://www.uhs-hints.com/uhsweb/sherlock-testament",
+      "author": "Stanley Dunigan",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=sherlock-testament.zip"
+    },
+    {
+      "title": "Tex Murphy: Overseer",
+      "url": "https://www.uhs-hints.com/uhsweb/overseer",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=overseer.zip"
+    },
+    {
+      "title": "Theme Hospital",
+      "url": "https://www.uhs-hints.com/uhsweb/hospital",
+      "author": "Christopher Zacharias",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=hospital.zip"
+    },
+    {
+      "title": "Timequest",
+      "url": "https://www.uhs-hints.com/uhsweb/tq",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tq.zip"
+    },
+    {
+      "title": "TimeScape",
+      "url": "https://www.uhs-hints.com/uhsweb/timescap",
+      "author": "Frank D. Nicodem, Jr.",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=timescap.zip"
+    },
+    {
+      "title": "Titanic: Adventure Out of Time",
+      "url": "https://www.uhs-hints.com/uhsweb/titanic",
+      "author": "Erik Gos",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=titanic.zip"
+    },
+    {
+      "title": "Tomb Raider 2",
+      "url": "https://www.uhs-hints.com/uhsweb/tr2",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tr2.zip"
+    },
+    {
+      "title": "Tomb Raider 4: The Last Revelation",
+      "url": "https://www.uhs-hints.com/uhsweb/tr4",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tr4.zip"
+    },
+    {
+      "title": "Tony Tough and the Night of Roasted Moths",
+      "url": "https://www.uhs-hints.com/uhsweb/tonytuff",
+      "author": "Lynn Hendricks (updated 28-Apr-03)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tonytuff.zip"
+    },
+    {
+      "title": "Toonstruck",
+      "url": "https://www.uhs-hints.com/uhsweb/tstruck",
+      "author": "Christopher Zacharias",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=tstruck.zip"
+    },
+    {
+      "title": "Torin's Passage",
+      "url": "https://www.uhs-hints.com/uhsweb/torin",
+      "author": "Daniel Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=torin.zip"
+    },
+    {
+      "title": "Traitors Gate",
+      "url": "https://www.uhs-hints.com/uhsweb/traitors",
+      "author": "Robert Norton (updated 10-Jan-01)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=traitors.zip"
+    },
+    {
+      "title": "Trinity",
+      "url": "https://www.uhs-hints.com/uhsweb/trinity",
+      "author": "Kurt Kalata",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=trinity.zip"
+    },
+    {
+      "title": "Ultima 7: Black Gate",
+      "url": "https://www.uhs-hints.com/uhsweb/ultima7",
+      "author": "Lescha von Junitsi",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ultima7.zip"
+    },
+    {
+      "title": "Ultima 9: Ascension",
+      "url": "https://www.uhs-hints.com/uhsweb/ultima9",
+      "author": "Matthew Murray and Jeanne Muse (updated 14-Dec-04)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ultima9.zip"
+    },
+    {
+      "title": "Under a Killing Moon",
+      "url": "https://www.uhs-hints.com/uhsweb/uakm",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uakm.zip"
+    },
+    {
+      "title": "Uninvited",
+      "url": "https://www.uhs-hints.com/uhsweb/uninvite",
+      "author": "Diana Griffiths",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uninvite.zip"
+    },
+    {
+      "title": "Unreal",
+      "url": "https://www.uhs-hints.com/uhsweb/unreal",
+      "author": "Robert Norton",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=unreal.zip"
+    },
+    {
+      "title": "Uplink",
+      "url": "https://www.uhs-hints.com/uhsweb/uplink",
+      "author": "Markus Hietava",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uplink.zip"
+    },
+    {
+      "title": "Uru: Ages Beyond Myst",
+      "url": "https://www.uhs-hints.com/uhsweb/uru",
+      "author": "Jason Strautman (updated 13-Jan-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uru.zip"
+    },
+    {
+      "title": "Uru: Path of the Shell",
+      "url": "https://www.uhs-hints.com/uhsweb/uru-pots",
+      "author": "Tim Frazee (updated 27-Feb-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uru-pots.zip"
+    },
+    {
+      "title": "Uru: To D'ni",
+      "url": "https://www.uhs-hints.com/uhsweb/uru-todni",
+      "author": "Tim Frazee (updated 26-Mar-05)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=uru-todni.zip"
+    },
+    {
+      "title": "A Vampyre Story",
+      "url": "https://www.uhs-hints.com/uhsweb/vampyre",
+      "author": "Luke Charman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=vampyre.zip"
+    },
+    {
+      "title": "Warcraft 2: Tides of Darkness",
+      "url": "https://www.uhs-hints.com/uhsweb/wc2",
+      "author": "Kurt Kalata and Paul O'Keefe",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=wc2.zip"
+    },
+    {
+      "title": "The Ward",
+      "url": "https://www.uhs-hints.com/uhsweb/ward",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=ward.zip"
+    },
+    {
+      "title": "Wasteland",
+      "url": "https://www.uhs-hints.com/uhsweb/wastelan",
+      "author": "Stephen Mackie",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=wastelan.zip"
+    },
+    {
+      "title": "The Watchmaker",
+      "url": "https://www.uhs-hints.com/uhsweb/watchmkr",
+      "author": "Chris Garson",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=watchmkr.zip"
+    },
+    {
+      "title": "Wild Wild West: The Steel Assassin",
+      "url": "https://www.uhs-hints.com/uhsweb/www-tsa",
+      "author": "Robert Norton (updated 06-Apr-00)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=www-tsa.zip"
+    },
+    {
+      "title": "The Witcher",
+      "url": "https://www.uhs-hints.com/uhsweb/witcher",
+      "author": "Ethan Sherr-Ziarko",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=witcher.zip"
+    },
+    {
+      "title": "The Witcher 2: Assassins of Kings",
+      "url": "https://www.uhs-hints.com/uhsweb/witcher2",
+      "author": "Stanley Dunigan (updated 17-Sep-11)",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=witcher2.zip"
+    },
+    {
+      "title": "Wizardry 8",
+      "url": "https://www.uhs-hints.com/uhsweb/wiz8",
+      "author": "Paul Connelly",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=wiz8.zip"
+    },
+    {
+      "title": "The X-Files",
+      "url": "https://www.uhs-hints.com/uhsweb/xfiles",
+      "author": "Jeanne Muse",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=xfiles.zip"
+    },
+    {
+      "title": "Zak McKracken",
+      "url": "https://www.uhs-hints.com/uhsweb/zak",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=zak.zip"
+    },
+    {
+      "title": "Zork III: The Dungeon Master",
+      "url": "https://www.uhs-hints.com/uhsweb/zork3",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=zork3.zip"
+    },
+    {
+      "title": "Zork Nemesis",
+      "url": "https://www.uhs-hints.com/uhsweb/nemesis",
+      "author": "Jason Strautman",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=nemesis.zip"
+    },
+    {
+      "title": "Zork: Grand Inquisitor",
+      "url": "https://www.uhs-hints.com/uhsweb/zgi",
+      "author": "Matthew Murray",
+      "download_url": "https://www.uhs-hints.com/files/download.php?filename=zgi.zip"
+    }
+  ]
+}
