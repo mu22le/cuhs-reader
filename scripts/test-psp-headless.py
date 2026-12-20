@@ -133,6 +133,11 @@ def main() -> int:
     guides_dir.mkdir(parents=True, exist_ok=True)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    sample_guide_src = Path(__file__).resolve().parent.parent / "samples" / "cuhs-user-guide.cuhs"
+    if sample_guide_src.exists():
+        shutil.copy2(sample_guide_src, guides_dir / "cuhs-user-guide.cuhs")
+        print(f"Copied sample guide to {guides_dir / 'cuhs-user-guide.cuhs'}")
+
     uhs_path = guides_dir / "sample.uhs"
     cuhs_path = guides_dir / "sample.cuhs"
     uhs_bytes = build_sample_uhs()
@@ -140,14 +145,19 @@ def main() -> int:
     print(f"Wrote {uhs_path} ({len(uhs_bytes)} bytes)")
 
     # Scripted inputs (emulated seconds:sceCtrl bitmask:duration):
-    # - 1.5s: Cross (0x4000) opens ConfirmConvert for sample.uhs
-    # - 2.5s: Cross (0x4000) starts conversion -> writes sample.cuhs -> opens TOC
+    # - Wait for FileChooser (shows CUHS-USER-GUIDE.CUHS and SAMPLE.UHS)
+    # - 1.0s: Down  (0x0040) selects SAMPLE.UHS (Wait: 'C' < 'S' in ASCII)
+    # - 1.5s: Cross (0x4000) opens ConfirmConvert for SAMPLE.UHS
+    # - 2.5s: Cross (0x4000) starts conversion -> writes SAMPLE.cuhs -> opens TOC
     # - 5.0s: Down  (0x0040) highlights Episode 2 in TOC
     # - 5.5s: Cross (0x4000) opens Episode 2
-    press_script = "1.5:0x4000:0.25,2.5:0x4000:0.25,5.0:0x0040:0.25,5.5:0x4000:0.25"
+    if sample_guide_src.exists():
+        press_script = "1.0:0x0040:0.20,1.6:0x4000:0.25,2.6:0x4000:0.25,5.0:0x0040:0.25,5.6:0x4000:0.25"
+    else:
+        press_script = "1.5:0x4000:0.25,2.5:0x4000:0.25,5.0:0x0040:0.25,5.5:0x4000:0.25"
     screenshots = ",".join([
-        f"1.0:{out_dir / '01_chooser.png'}",
-        f"2.0:{out_dir / '02_confirm.png'}",
+        f"0.7:{out_dir / '01_chooser.png'}",
+        f"2.1:{out_dir / '02_confirm.png'}",
         f"4.5:{out_dir / '03_toc.png'}",
         f"6.5:{out_dir / '04_ep2.png'}",
     ])

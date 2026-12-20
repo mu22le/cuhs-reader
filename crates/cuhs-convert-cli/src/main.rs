@@ -36,17 +36,45 @@ fn main() {
             ConversionPhase::IndexingToc => "Building 2-layer TOC",
             ConversionPhase::WritingCuhs => "Serializing .cuhs",
             ConversionPhase::Done => "Done",
+            ConversionPhase::Failed => "Failed",
         };
         print!("\r[{:>3}%] {:<22}", progress.percent, label);
         let _ = io::stdout().flush();
 
-        if progress.phase == ConversionPhase::Done {
+        if matches!(
+            progress.phase,
+            ConversionPhase::Done | ConversionPhase::Failed
+        ) {
             println!();
             break;
         }
     }
 
-    let (toc_count, node_count) = job.stats();
+    let report = job.report();
+    if let Some(err) = report.error {
+        eprintln!("Conversion failed for '{}': {}", input_path.display(), err);
+        for warning in &report.warnings {
+            eprintln!("  Warning: {}", warning);
+        }
+        process::exit(1);
+    }
+
+    if !report.warnings.is_empty() {
+        eprintln!(
+            "Converted with {} warning(s):",
+            report.warnings.len()
+        );
+        for warning in report.warnings.iter().take(25) {
+            eprintln!("  Warning: {}", warning);
+        }
+        if report.warnings.len() > 25 {
+            eprintln!(
+                "  ... and {} more warning(s)",
+                report.warnings.len() - 25
+            );
+        }
+    }
+
     let cuhs_bytes = job.take_output();
     if let Err(err) = fs::write(&output_path, &cuhs_bytes) {
         eprintln!("Failed to write '{}': {}", output_path.display(), err);
@@ -54,11 +82,16 @@ fn main() {
     }
 
     println!(
-        "Converted '{}' -> '{}' ({} bytes, {} TOC entries, {} nodes)",
+        "Converted '{}' -> '{}' ({}, {} bytes, {} TOC entries, {} nodes, {} hints, {} text, {} links resolved/{} unresolved)",
         input_path.display(),
         output_path.display(),
+        report.format,
         cuhs_bytes.len(),
-        toc_count,
-        node_count
+        report.toc_count,
+        report.node_count,
+        report.hints_count,
+        report.text_hunks_count,
+        report.links_resolved,
+        report.links_unresolved
     );
 }

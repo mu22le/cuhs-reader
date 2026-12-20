@@ -238,6 +238,16 @@ fn main() {
                         cursor: 0,
                     };
                     dirty = true;
+                } else if progress.phase == ConversionPhase::Failed {
+                    top_console.select();
+                    if let Some(err) = job.error() {
+                        println!("\x1b[2J\x1b[0;0HConversion failed:\n{}\n\n[B] Back", err);
+                    }
+                    state = DsScreen::Chooser {
+                        entries: scan_sd_guides(),
+                        cursor: 0,
+                    };
+                    dirty = true;
                 } else if progress.phase == ConversionPhase::Done {
                     let out_path = entry.path.with_extension("cuhs");
                     let done = std::mem::replace(job, ConversionJob::empty());

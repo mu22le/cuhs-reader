@@ -223,3 +223,32 @@ impl ReaderSession {
         }
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_sample_user_guide_opens_and_reads_all_hints() {
+        let bytes = include_bytes!("../../../samples/cuhs-user-guide.cuhs");
+        let mut doc = CuhsDocument::open(SliceSource(bytes)).expect("sample guide should open");
+        assert_eq!(doc.title, "CUHS Reader - Quick Start Guide");
+        assert_eq!(doc.toc.len(), 4);
+        let mut total_items = 0usize;
+        let mut total_lines = 0usize;
+        for entry in doc.toc.clone() {
+            let children = doc
+                .read_children(entry.node_index)
+                .expect("section children should read");
+            assert!(!children.is_empty());
+            for child in children {
+                let lines = doc.read_lines(&child).expect("hint lines should read");
+                assert!(!lines.is_empty());
+                total_items += 1;
+                total_lines += lines.len();
+            }
+        }
+        assert_eq!(total_items, 12);
+        assert!(total_lines >= 30);
+    }
+}

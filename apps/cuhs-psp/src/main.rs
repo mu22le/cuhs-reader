@@ -558,6 +558,18 @@ fn psp_main() {
                         status: Some("Conversion cancelled".to_string()),
                     };
                     dirty = true;
+                } else if progress.phase == ConversionPhase::Failed {
+                    let msg = job
+                        .error()
+                        .map(|e| format!("Convert error: {}", e))
+                        .unwrap_or_else(|| format!("Failed to convert {}", filename));
+                    screen = PspScreen::FileChooser {
+                        files: scan_guides_dir(),
+                        cursor: 0,
+                        scroll: 0,
+                        status: Some(msg),
+                    };
+                    dirty = true;
                 } else if progress.phase == ConversionPhase::Done {
                     let stem = if ends_with_ignore_ascii_case(filename, ".uhs") {
                         &filename[..filename.len() - 4]
@@ -566,6 +578,7 @@ fn psp_main() {
                     };
                     let out_name = format!("{}.cuhs", stem);
                     let out_path = format!("ms0:/PSP/GAME/UHSReader/guides/{}\0", out_name);
+                    let warn_count = job.warnings().len();
                     let job_done = core::mem::replace(job, ConversionJob::empty());
                     let bytes = job_done.take_output();
                     if !write_entire_psp_file(out_path.as_bytes(), &bytes) {
@@ -578,6 +591,7 @@ fn psp_main() {
                     } else if let Some(src) = PspFileSource::open(out_path.as_bytes()) {
                         match CuhsDocument::open(src) {
                             Ok(doc) => {
+                                let _ = warn_count;
                                 screen = PspScreen::Reading {
                                     doc,
                                     session: ReaderSession::default(),

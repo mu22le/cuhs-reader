@@ -92,6 +92,21 @@ jobs:
           name: cuhs-psp-eboot
           path: apps/cuhs-psp/target/mipsel-sony-psp/release/EBOOT.PBP
 
+      - name: Package PSP release ZIP with sample guide & README
+        run: |
+          mkdir -p /tmp/psp-pkg/PSP/GAME/UHSReader/guides dist-psp
+          cp apps/cuhs-psp/target/mipsel-sony-psp/release/EBOOT.PBP /tmp/psp-pkg/PSP/GAME/UHSReader/EBOOT.PBP
+          cp samples/cuhs-user-guide.cuhs /tmp/psp-pkg/PSP/GAME/UHSReader/guides/cuhs-user-guide.cuhs
+          cp packaging/psp/README.txt /tmp/psp-pkg/README.txt
+          (cd /tmp/psp-pkg && zip -r "$GITHUB_WORKSPACE/dist-psp/cuhs-psp.zip" PSP README.txt)
+          unzip -l dist-psp/cuhs-psp.zip
+
+      - name: Upload PSP ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cuhs-psp-zip
+          path: dist-psp/cuhs-psp.zip
+
   psp-headless-test:
     name: Test PSP EBOOT.PBP (PPSSPPHeadless)
     needs: [psp-viewer]
