@@ -167,11 +167,11 @@ jobs:
 
       - name: Install Nightly Rust + rust-src for 3DS
         run: |
-          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain nightly
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain nightly-2026-12-11
           echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
           echo "/opt/devkitpro/devkitARM/bin" >> "$GITHUB_PATH"
           echo "/opt/devkitpro/tools/bin" >> "$GITHUB_PATH"
-          "$HOME/.cargo/bin/rustup" component add rust-src --toolchain nightly
+          "$HOME/.cargo/bin/rustup" component add rust-src --toolchain nightly-2026-12-11
 
       - name: Install cargo-3ds
         run: cargo install --locked --git https://github.com/rust3ds/cargo-3ds
