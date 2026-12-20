@@ -192,9 +192,12 @@ def main() -> int:
         if pat.lower() in result.stdout.lower():
             errors.append(f"Crash/error signature found in PPSSPP log: {pat!r}")
 
-    if not cuhs_path.exists():
-        errors.append(f"Expected output file was not created: {cuhs_path}")
+    cuhs_matches = [p for p in guides_dir.iterdir() if p.is_file() and p.name.lower() == "sample.cuhs"]
+    if not cuhs_matches:
+        present = sorted(p.name for p in guides_dir.iterdir())
+        errors.append(f"Expected output file matching sample.cuhs not found (present: {present})")
     else:
+        cuhs_path = cuhs_matches[0]
         cuhs_bytes = cuhs_path.read_bytes()
         print(f"Found {cuhs_path} ({len(cuhs_bytes)} bytes)")
         if len(cuhs_bytes) < 32:

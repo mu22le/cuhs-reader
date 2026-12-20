@@ -146,7 +146,7 @@ jobs:
           path: |
             psp-test/out/ppsspp.log
             psp-test/out/*.png
-            psp-test/out/memstick/PSP/GAME/UHSReader/guides/sample.cuhs
+            psp-test/out/memstick/PSP/GAME/UHSReader/guides/*.cuhs
           if-no-files-found: ignore
 
   nintendo-3ds-viewer:
