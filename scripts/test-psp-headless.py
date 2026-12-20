@@ -145,16 +145,13 @@ def main() -> int:
     print(f"Wrote {uhs_path} ({len(uhs_bytes)} bytes)")
 
     # Scripted inputs (emulated seconds:sceCtrl bitmask:duration):
-    # - Wait for FileChooser (shows CUHS-USER-GUIDE.CUHS and SAMPLE.UHS)
-    # - 1.0s: Down  (0x0040) selects SAMPLE.UHS (Wait: 'C' < 'S' in ASCII)
+    # - In ASCII order on PPSSPP's FAT listing, SAMPLE.UHS ('S'=83) sorts before
+    #   cuhs-user-guide.cuhs ('c'=99), so index 0 is already SAMPLE.UHS.
     # - 1.5s: Cross (0x4000) opens ConfirmConvert for SAMPLE.UHS
     # - 2.5s: Cross (0x4000) starts conversion -> writes SAMPLE.cuhs -> opens TOC
     # - 5.0s: Down  (0x0040) highlights Episode 2 in TOC
     # - 5.5s: Cross (0x4000) opens Episode 2
-    if sample_guide_src.exists():
-        press_script = "1.0:0x0040:0.20,1.6:0x4000:0.25,2.6:0x4000:0.25,5.0:0x0040:0.25,5.6:0x4000:0.25"
-    else:
-        press_script = "1.5:0x4000:0.25,2.5:0x4000:0.25,5.0:0x0040:0.25,5.5:0x4000:0.25"
+    press_script = "1.5:0x4000:0.25,2.5:0x4000:0.25,5.0:0x0040:0.25,5.5:0x4000:0.25"
     screenshots = ",".join([
         f"0.7:{out_dir / '01_chooser.png'}",
         f"2.1:{out_dir / '02_confirm.png'}",
