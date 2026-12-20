@@ -1,39 +1,57 @@
 name: Update UHS Guide Catalog
 
 on:
-  schedule:
-    - cron: "0 4 * * 0" # Weekly Sunday 04:00 UTC
   workflow_dispatch:
+
+permissions: {}
 
 jobs:
   build-catalog:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Scrape uhs-hints.com index into catalog.json
         run: |
           python3 - << 'EOF'
-          import json, re, urllib.request
+          import html, json, re, sys, urllib.request
           from datetime import datetime, timezone
 
-          # Generates a compact static catalog.json for PSP/3DS offline sync
-          letters = ["num"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
+          # Generates a compact static catalog.json from uhs-hints.com's full index
+          req = urllib.request.Request(
+              "https://www.uhs-hints.com/hints/allhints.php",
+              headers={"User-Agent": "cuhs-catalog/1.0"},
+          )
+          body = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
+
           guides = []
-          for letter in letters:
-              url = f"https://www.uhs-hints.com/uhs/byletter/{letter}.php"
-              try:
-                  html = urllib.request.urlopen(url, timeout=15).read().decode("latin1", "ignore")
-                  for href, title in re.findall(r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a>', html, re.I):
-                      if "/uhsweb/" in href or href.endswith(".uhs"):
-                          guides.append({
-                              "title": title.strip(),
-                              "url": href if href.startswith("http") else f"https://www.uhs-hints.com{href}",
-                          })
-              except Exception:
-                  pass
+          seen = set()
+          for block in re.findall(r'<li[^>]*>(.*?)</li>', body, re.S | re.I):
+              title_m = re.search(r'<span[^>]*class="hint-title"[^>]*>(.*?)</span>', block, re.S | re.I)
+              href_m = re.search(r'<a[^>]*href="([^"]*(?:/uhsweb/|\.uhs)[^"]*)"', block, re.I)
+              if not title_m or not href_m:
+                  continue
+              title = html.unescape(re.sub(r'<[^>]+>', '', title_m.group(1))).strip()
+              href = html.unescape(href_m.group(1)).strip()
+              url = href if href.startswith("http") else f"https://www.uhs-hints.com{href}"
+              if not title or url in seen:
+                  continue
+              seen.add(url)
+              entry = {"title": title, "url": url}
+              author_m = re.search(r'<span[^>]*class="hint-author"[^>]*>(.*?)</span>', block, re.S | re.I)
+              if author_m:
+                  author = html.unescape(re.sub(r'<[^>]+>', '', author_m.group(1))).strip()
+                  if author:
+                      entry["author"] = author
+              dl_m = re.search(r'<a[^>]*href="(/files/download\.php\?[^"]+)"', block, re.I)
+              if dl_m:
+                  entry["download_url"] = f"https://www.uhs-hints.com{html.unescape(dl_m.group(1))}"
+              guides.append(entry)
+
+          if not guides:
+              print("Error: no guides parsed from uhs-hints.com/hints/allhints.php", file=sys.stderr)
+              sys.exit(1)
 
           catalog = {
               "updated_at": datetime.now(timezone.utc).isoformat(),
@@ -42,11 +60,10 @@ jobs:
           }
           with open("catalog.json", "w", encoding="utf-8") as f:
               json.dump(catalog, f, indent=2)
+          print(f"Wrote catalog.json with {len(guides)} guides")
           EOF
-      - name: Commit updated catalog.json
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add catalog.json
-          git diff --staged --quiet || git commit -m "chore: refresh uhs-hints catalog.json"
-          git push
+      - name: Upload catalog.json artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: uhs-catalog
+          path: catalog.json
