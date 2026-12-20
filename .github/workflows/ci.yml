@@ -92,6 +92,51 @@ jobs:
           name: cuhs-psp-eboot
           path: apps/cuhs-psp/target/mipsel-sony-psp/release/EBOOT.PBP
 
+  psp-headless-test:
+    name: Test PSP EBOOT.PBP (PPSSPPHeadless)
+    needs: [psp-viewer]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download EBOOT.PBP artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: cuhs-psp-eboot
+          path: psp-test/eboot
+
+      - name: Download and extract PPSSPPHeadless from official AppImage
+        run: |
+          mkdir -p /tmp/ppsspp
+          curl -fSL -o /tmp/ppsspp/PPSSPP.AppImage \
+            "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-anylinux-x86_64.AppImage"
+          chmod +x /tmp/ppsspp/PPSSPP.AppImage
+          (cd /tmp/ppsspp && ./PPSSPP.AppImage --appimage-extract > /dev/null)
+          HEADLESS_BIN=$(find /tmp/ppsspp/squashfs-root -name PPSSPPHeadless -type f | head -n 1)
+          test -n "$HEADLESS_BIN"
+          chmod +x "$HEADLESS_BIN"
+          echo "PPSSPP_HEADLESS=$HEADLESS_BIN" >> "$GITHUB_ENV"
+          echo "Found $HEADLESS_BIN"
+
+      - name: Run headless boot & conversion smoke test
+        run: |
+          python3 scripts/test-psp-headless.py \
+            --ppsspp "$PPSSPP_HEADLESS" \
+            --eboot psp-test/eboot/EBOOT.PBP \
+            --out-dir psp-test/out
+
+      - name: Upload PPSSPP test logs & screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ppsspp-headless-test
+          path: |
+            psp-test/out/ppsspp.log
+            psp-test/out/*.png
+            psp-test/out/memstick/PSP/GAME/UHSReader/guides/sample.cuhs
+          if-no-files-found: ignore
+
   nintendo-3ds-viewer:
     name: Build 3DS .3dsx (cargo-3ds)
     runs-on: ubuntu-latest
@@ -141,7 +186,7 @@ jobs:
 
   release:
     name: Publish GitHub Release
-    needs: [cli-tools, psp-viewer, nintendo-3ds-viewer]
+    needs: [cli-tools, psp-viewer, psp-headless-test, nintendo-3ds-viewer]
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     permissions:
