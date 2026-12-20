@@ -112,12 +112,24 @@ jobs:
           curl -fSL -o /tmp/ppsspp/PPSSPP.AppImage \
             "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-anylinux-x86_64.AppImage"
           chmod +x /tmp/ppsspp/PPSSPP.AppImage
-          (cd /tmp/ppsspp && ./PPSSPP.AppImage --appimage-extract > /dev/null)
-          HEADLESS_BIN=$(find /tmp/ppsspp/squashfs-root -name PPSSPPHeadless -type f | head -n 1)
-          test -n "$HEADLESS_BIN"
-          chmod +x "$HEADLESS_BIN"
+          (cd /tmp/ppsspp && ./PPSSPP.AppImage --appimage-extract > /tmp/ppsspp/extract.log 2>&1) || {
+            cat /tmp/ppsspp/extract.log
+            exit 1
+          }
+          if [ -e /tmp/ppsspp/squashfs-root/bin/PPSSPPHeadless ]; then
+            HEADLESS_BIN="/tmp/ppsspp/squashfs-root/bin/PPSSPPHeadless"
+          else
+            HEADLESS_BIN=$(find /tmp/ppsspp/squashfs-root -name PPSSPPHeadless \( -type f -o -type l \) | head -n 1 || true)
+          fi
+          if [ -z "$HEADLESS_BIN" ]; then
+            echo "Could not locate PPSSPPHeadless inside AppImage:"
+            find /tmp/ppsspp -maxdepth 4 -iname '*ppsspp*'
+            exit 1
+          fi
+          chmod +x "$HEADLESS_BIN" || true
           echo "PPSSPP_HEADLESS=$HEADLESS_BIN" >> "$GITHUB_ENV"
           echo "Found $HEADLESS_BIN"
+          ls -la "$HEADLESS_BIN"
 
       - name: Run headless boot & conversion smoke test
         run: |
